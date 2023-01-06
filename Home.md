@@ -1,1 +1,1 @@
-Welcome to the grouse-cms wiki!
+# Welcome to the GROUSE wiki! 
