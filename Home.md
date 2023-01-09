@@ -1,11 +1,16 @@
 # Welcome to the GROUSE wiki! 
 
+Please review the main [README](https://github.com/gpcnetwork/grouse-cms#readme) page for all the following essential information about GROUSE: 
+- [GROUSE Protocol and Compliance](https://github.com/gpcnetwork/grouse-cms#gpc-reusable-observable-study-environment-grouse)
+- [GROUSE Data Source and Provenance](https://github.com/gpcnetwork/grouse-cms#data-resources) 
+
+The figure below illustrates system architecture of the GROUSE environment, which is composed of a data lake, a data warehouse and analytic workbenches. 
+
 ![grouse-architecture](res/img/grouse-architecture.png)
 
-The above figure illustrates system architecture of the GROUSE environment, which is composed of a data lake, a data warehouse and analytic workbenches. 
-- A) “Data Lake”: data (including GDIT physical media) are loaded into secure S3 buckets via Secure Shell File Transfer Protocol (SFTP) or Transport Layer Security (TLS) 1.2 Protocol. 
-- B) “Data Warehouse”: data is extracted and loaded into Snowflake for data transformation into the PCORnet Common Data Model and de-identification. 
-- C) “Analytic Workbench”: to minimize the burden on researchers of learning to navigate the cloud environment, we adopted an AWS solution —service workbench, where approved users can self-service to deploy either Windows or Linux analytic “workspaces” of multiple analytical applications (e.g., R, Python, SAS) and varying computing power based upon their needs. From each analytical “workspace”, a dedicated connection can be created to the backend GROUSE database where researchers have full visibility to multiple schemas and can choose to either query from the original CMS schema or a transformed CDM schema. 
+- A) `Data Lake`: data (including GDIT physical media) are loaded into secure S3 buckets via Secure Shell File Transfer Protocol (SFTP) or Transport Layer Security (TLS) 1.2 Protocol. 
+- B) `Data Warehouse`: data is extracted and loaded into Snowflake for data transformation into the PCORnet Common Data Model and de-identification. 
+- C) `Analytic Workbench`: to minimize the burden on researchers of learning to navigate the cloud environment, we adopted an AWS solution —service workbench, where approved users can self-service to deploy either Windows or Linux analytic “workspaces” of multiple analytical applications (e.g., R, Python, SAS) and varying computing power based upon their needs. From each analytical “workspace”, a dedicated connection can be created to the backend GROUSE database where researchers have full visibility to multiple schemas and can choose to either query from the original CMS schema or a transformed CDM schema. 
 
 **************************************************************************************
 
