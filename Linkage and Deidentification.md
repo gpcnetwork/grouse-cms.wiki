@@ -1,4 +1,4 @@
-The linkage and deidentification process can be summarised in the diagram below
+Following the principles described in [README/Linkage and Deidentification section](https://github.com/gpcnetwork/grouse-cms#linkage-and-deidentification), the linkage and deidentification process can be summarised in the diagram below:
 
 ![linkage-deid](res/img/linkage-deid-workflow.png)
 
