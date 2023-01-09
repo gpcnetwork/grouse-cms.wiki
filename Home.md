@@ -10,8 +10,8 @@ The above figure illustrates system architecture of the GROUSE environment, whic
 **************************************************************************************
 
 ## Key Stakeholders
-- Principal Investigator: Dr. Lemuel R. Waitman <lrwq3w@umsystem.edu> (DUA Custodian)
-- Research Lead: Dr. Xing Song <xsm7f@umsystem.edu> (Lead Faculty, Point of Contact)
+- Principal Investigator: [Dr. Lemuel R. Waitman](mailto:lrwq3w@umsystem.edu) (DUA Custodian)
+- Research Lead: [Dr. Xing Song](xsm7f@umsystem.edu) (Lead Faculty, Point of Contact)
 - Technical Leads: Shaun Ferguson (Lead DevOps)
 - Security Leads: Ernest Anye (Senior InfoSec)
 
