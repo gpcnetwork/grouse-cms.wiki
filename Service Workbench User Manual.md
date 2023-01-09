@@ -238,6 +238,9 @@ myconn <- DBI::dbConnect(drv = odbc::odbc(),
 
 ## Connect to Snowflake with SAS/ACCESS on Windows
 
+https://github.com/gpcnetwork/gpc-cdm/blob/main/doc/SAS_Tips/AccessingDBfilesSAS.docx 
+
+https://github.com/Missouri-BMI/GROUSE/blob/main/src/sas/Writing_to_Snowflake.sas 
 
 ***************************************************************
 
