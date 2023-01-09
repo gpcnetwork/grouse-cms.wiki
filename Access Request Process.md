@@ -1,4 +1,4 @@
-[grouse-onboarding-process](res/img/grouse-onboarding-process.png)
+![grouse-onboarding-process](res/img/grouse-onboarding-process.png)
 
 Step 1: Define project and prepare Aim page (or equivalent documents with sufficient details on study scope and how GROUSE is expected to be used for the study)
 - Aim page or equivalent project narrative
@@ -41,3 +41,4 @@ Step 6: Compliance and Training Requirements – in compliance with HIPAA and NI
 
 Step 7: Account initialization and activation – Upon approval of GROUSE Access request, GROUSE honest broker will coordinate the creation of your GROUSE database and analytical workbench accounts as well as provide onboard training. 
 
+Step 8: Once accounts are activated, read training material in public repository and schedule an onboard training with GROUSE Honest Broker. 
