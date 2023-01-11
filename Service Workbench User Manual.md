@@ -134,6 +134,8 @@ It would take around ~20 minutes for the remote desktop to launch. When you firs
 
 ### Launch a SageMaker Notebook
 
+The Python workspace will be deployed as a Jupyter notebook fully managed by AWS SageMaker service. For more information, see the [SageMaker Getting Started Guide](https://docs.aws.amazon.com/sagemaker/latest/dg/gs-console.html) 
+
 
 ************************************************
 
@@ -318,7 +320,10 @@ Note that the double quotation marks around the directory are needed to ensure t
 
 When connecting to another data source, a keyword is required by the libname statement is to indicate the type of data in the library. SAS has interfaces to many different types of data including Excel files, Microsoft SQL Server, Oracle, PostgreSQL, and Snowflake databases and many other databases. You can run the following libname statement for connecting to Snowflake and point to the target schema you want to query from:
 ```
-libname indata snow server="&myserverID" user="&mysnowuser" password="&mysnowpw" warehouse=<your snowflake data warehouse> database=<your snowflake database> role=<your snowflake role> SCHEMA=<your snowflake target schema> ACCESS=READONLY readbuff=32000 insertbuff=32000 dbcommit=0;
+libname indata snow server="&myserverID" user="&mysnowuser" password="&mysnowpw" 
+warehouse=<your snowflake data warehouse> database=<your snowflake database> 
+role=<your snowflake role> SCHEMA=<your snowflake target schema> 
+ACCESS=READONLY readbuff=32000 insertbuff=32000 dbcommit=0;
 
 proc sql ...;
 run;
