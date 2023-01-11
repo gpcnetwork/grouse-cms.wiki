@@ -182,6 +182,7 @@ To compare and verify study data between the cloud bucket and a workspace sync d
 ***************************************************
 
 # Use R/Rstuio on Windows Workspace
+It will be as simple as running R/Rtusio on your own Windows by double clicking the application logo on your virtual machine desktop. 
 
 ## Set up ODBC Connector on Windows Workspace
 ## Step 1: Validate ODBC Driver Installation
@@ -207,7 +208,7 @@ Note: once your snowflake has been activated, the `[snowflake_account_name]` can
 
 `Database` and `Schema` are optional. You may have visibility to all other databases and schema once the connection is established. However, you may not be able to query all databases depending on your role privilege on the Snowflake side.
 
-## Connect to Snowflake with ODBC driver
+## Step 3: Connect to Snowflake with ODBC driver
 You will need to install the [DBI](https://cran.r-project.org/web/packages/DBI/index.html) and [odbc](https://cran.r-project.org/web/packages/odbc/index.html) packages before making the database. After ODBC connector is properly configured, you can simply run the following R command to establish the Snowflake database connection: 
 
 ```
@@ -233,6 +234,42 @@ myconn <- DBI::dbConnect(drv = odbc::odbc(),
                          dsn = Sys.getenv("ODBC_DSN_NAME"),
                          uid = Sys.getenv("SNOWFLAKE_USER"),
                          pwd = Sys.getenv("SNOWFLAKE_PWD"))
+```
+
+## Export data from Snowflake into R
+The followings are a few sample codes to query permitted snowflake tables/views into R, which requires the following two additional R packages: 
+- [tidyverse](https://cran.r-project.org/web/packages/tidyverse/index.html): for %>% operator
+- [dbplyr](https://cran.r-project.org/web/packages/dbplyr/index.html): for database interfacing
+
+### Load data in using R function by embedding SQL codes
+The classic method for loading data from SQL database is to directly send SQL queries over to the database engine, run the queries and return the result back as a data.frame.
+
+```
+dat1a<-dbGetQuery(myconn, 
+                 "select * from ALS.ALS_PT_TABLE")
+```
+
+### Load data in using R function interfacing with SQL
+There are existing R packages with wrapper function that can interface with SQL. In other words, instead of writing out the SQL codes, you can just call the R function to perform some simple SQL operations, such as read a single table into R and write a single table over to SQL database. 
+
+```
+dat1b<-tbl(myconn,in_schema("ALS","ALS_PT_TABLE")) %>% 
+  collect() # the collect statement to materialize the result
+```
+
+OR 
+
+```
+dat1c<-tbl(myconn,sql("select * from ALS.ALS_PT_TABLE")) %>%
+  collect() # the collect statement to materialize the result
+```
+
+# Load data in using SQL chunk supported by Rmd
+R markdown further simplified the above codes for embedding SQL queries by including "SQL code chunks". SQL code chunk is implemented with the chunk header of parameters `sql, connection, output.var`. 
+
+```
+```{sql, connection=myconn, output.var="dat1d"}
+select * from ALS.ALS_PT_TABLE
 ```
 
 ***************************************************************
@@ -294,15 +331,9 @@ run;
 ## Connect to Snowflake with Pyhon Connector 
 
 ## Install Dependencies
+You will need to install the following dependent packages in order to call the Snowflake Python connector:
 
-You will need to install the following dependent packages in order to
-call the Snowflake Python connector:
-
-<div class="code panel pdl" style="border-width: 1px;">
-
-<div class="codeContent panelContent pdl">
-
-``` java
+```
 ###### Requirements without Version Specifiers ######
 snowflake-connector-python
 
@@ -310,17 +341,9 @@ snowflake-connector-python
 cffi > 1.10.1
 ```
 
-</div>
-
-</div>
-
 ## Snowflake Python Connector
 
- The following is the python codes for establishing snowflake connection
-
-<div class="code panel pdl" style="border-width: 1px;">
-
-<div class="codeContent panelContent pdl">
+The following is the python codes for establishing snowflake connection
 
 ``` java
 import snowflake.connector
@@ -332,12 +355,7 @@ ctx = snowflake.connector.connect(
 )
 ```
 
-</div>
-
-</div>
-
-With MFA set up on the snowflake side, a Duo push will automatically be
-triggered. Please make sure to accept the connection.  
+With MFA set up on the snowflake side, a Duo push will automatically be triggered. Please make sure to accept the connection.  
 
 
 ***************************************************************
