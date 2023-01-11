@@ -208,8 +208,16 @@ Note: once your snowflake has been activated, the `[snowflake_account_name]` can
 `Database` and `Schema` are optional. You may have visibility to all other databases and schema once the connection is established. However, you may not be able to query all databases depending on your role privilege on the Snowflake side.
 
 ## Connect to Snowflake with ODBC driver
-### Step 1: Save Credentials as Environment Variable
-As security best practice, you never want to have any of your credentials inline your codes. To save your credentials as environment variable in R, navigate to `C:\Program Files\R\R-4.1.2\etc`, open file `Rprofile.site` in any text editor or in R and add your credential information with proper comments such as:
+You will need to install the [DBI](https://cran.r-project.org/web/packages/DBI/index.html) and [odbc](https://cran.r-project.org/web/packages/odbc/index.html) packages before making the database. After ODBC connector is properly configured, you can simply run the following R command to establish the Snowflake database connection: 
+
+```
+myconn <- DBI::dbConnect(drv = odbc::odbc(),
+                         dsn = <your dsn name>,
+                         uid = <your snowflake username>,
+                         pwd = <your snowflake password>)
+```
+
+Alternatively, **as security best practice, you never want to have any of your credentials inline your codes**. To save your credentials as environment variable in R, navigate to `C:\Program Files\R\R-4.1.2\etc`, open file `Rprofile.site` in any text editor or in R and add your credential information with proper comments such as:
 
 ```
 # add snowflake log-in credentials as environment variables
@@ -217,12 +225,7 @@ Sys.setenv(ODBC_DSN_NAME = 'XXXXX',
            SNOWFLAKE_USER = 'XXXXXXX',
            SNOWFLAKE_PWD = 'XXXXXXX')
 ```
-After saving the file, restart R (`.rs.restartR()`), and run
-`Sys.getenv()` to make sure that the environment variables are
-successfully loaded. 
-
-### Step 2: Make database connection call
-You will need to install the `DBI` and `odbc` packages before making the database. You can then make the database connection call by implicitly calling for the credentials saved in the environment:
+After saving the file, restart R (`.rs.restartR()`), and run `Sys.getenv()` to make sure that the environment variables are successfully loaded. You can then make the database connection call by implicitly calling for the credentials saved in the environment:
 
 ```
 # make database connection
@@ -237,42 +240,51 @@ myconn <- DBI::dbConnect(drv = odbc::odbc(),
 # Use SAS on Windows Workspace
 
 ## Connect to Snowflake with SAS/ACCESS on Windows
+SAS provides SAS/ACCESS interfaces to Snowflake database. Using this functionality when running SAS queries can reduce or eliminate the need to create copies of the PCORnet CDM as SAS files. A brief introduction to the SAS concepts that are needed to create these connections in the EDC report is provided in the initial sections of this document. The final two sections provide SAS codes to use as templates.
 
-https://github.com/gpcnetwork/gpc-cdm/blob/main/doc/SAS_Tips/AccessingDBfilesSAS.docx 
+### Understanding &variables, %let, and %includes in SAS
+A %let statement in SAS allows a value to be assigned to an &variable for use later in the program. When SAS compiles, it replaces occurrences of &variable in the code with the value of that variable. Similarly, the %include command places any code in the included file into the SAS program as though it was typed in at the location of the %include command.
 
-https://github.com/Missouri-BMI/GROUSE/blob/main/src/sas/Writing_to_Snowflake.sas 
+For example, consider a file named “login.sas”, which contains three %let statements. The contents of this file look like: 
+```
+%let myuser = %str(myusername);
+%let mypw = %str(mypassword);
+%let myserver = %str(myservername); 
+```
 
-***************************************************************
+These statements create three variables, &myuser, &mypw, and &myserver, which can be used later. Using the %str() syntax causes SAS to consider everything inside the () as part of the variable, even special characters. The statement 
+```
+%include “C:\login.sas”;
+```
+at the beginning of a program creates the three variables within that program. Later in the program these variables can be used by the command
+```
+libname snowflake snow server=”&myserver” ….
+```
+This command acts as if the code read 
+```
+libname snowflake snow server=”myservername” ….
+```
 
-# Use R on Linux Workspace
+This has two desirable properties: first, it masks the actual value of username/password when this code is shared with other users and second, it allows changes to this value to be made in a single location, rather than needing to occur each time the information is required. Using login files and &variables in this manner even permits different users to share code, simply by having each user create their own login file.
 
-## Connect to Snowflake with JDBC driver
+### Use SAS Libname Statement to Connect to Snowflake Database
+The SAS libname statement tells SAS where to find data. The general syntax for this statement is the same for all supported data source, but there are different options depending on the data type. In the
+```
+%let dpath = ;
+libname indata “&dpath”;
+```
+statement, libname is the SAS command, while indata is the name given to this data library. A SAS program can have many libname statements, each defining a different data library with a different name. When the data source is a set of SAS files, then the libname statement will have the form
+```
+libname indata “C:\MyDir\FileLocation\”;
+```
+Note that the double quotation marks around the directory are needed to ensure that SAS correctly interprets the entire string as a file system location and does not misinterpret any special characters.
 
--   Go to “D:/Data/inst_R” to install preloaded applications for R,
-    Rstudio and their dependencies (e.g. JDK and JRE)
+When connecting to another data source, a keyword is required by the libname statement is to indicate the type of data in the library. SAS has interfaces to many different types of data including Excel files, Microsoft SQL Server, Oracle, PostgreSQL, and Snowflake databases and many other databases. You can run the following libname statement for connecting to Snowflake and point to the target schema you want to query from:
+```
+libname indata snow server="&myserverID" user="&mysnowuser" password="&mysnowpw" warehouse=<your snowflake data warehouse> database=<your snowflake database> role=<your snowflake role> SCHEMA=<your snowflake target schema> ACCESS=READONLY readbuff=32000 insertbuff=32000 dbcommit=0;
 
-    -   DON’T move or rename the “driver” folder, as the exact path will
-        be needed later to call the driver
-
--   Copy the “.Renviron” file from “D:/Data/param” to your default
-    working directory.
-
--   Modify the “.Renviron” file as instructed
-
--   Copy the “conn_snowflake.R” file from “D:/Data/template” to your
-    working directory
-
--   Open “conn_snowflake.R” and run the corresponding chunk to make the
-    connection
-
-If you have Duo MFA turned on, make sure that it is configured to send auto push. Run provided sample script to make Snowflake database connection.
-
-``` R
-library(odbc)
-myconn <- DBI::dbConnect(odbc::odbc(),
-                         '[ODBC_DSN_NAME]',
-                         uid='[Your SNOWFLAKE Username]',
-                         pwd='[Your SNOWFLAKE Password]'')
+proc sql ...;
+run;
 ```
 
 ***************************************************************
