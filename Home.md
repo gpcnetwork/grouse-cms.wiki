@@ -6,6 +6,8 @@ Please review the main [README](https://github.com/gpcnetwork/grouse-cms#readme)
 
 The figure below illustrates system architecture of the GROUSE environment, which is composed of a data lake, a data warehouse and analytic workbenches. 
 
+(please refresh page if the figure is not immediately showing)
+
 ![grouse-architecture](res/img/grouse-architecture.png)
 
 - A) `Data Lake`: data (including GDIT physical media) are loaded into secure S3 buckets via Secure Shell File Transfer Protocol (SFTP) or Transport Layer Security (TLS) 1.2 Protocol. 

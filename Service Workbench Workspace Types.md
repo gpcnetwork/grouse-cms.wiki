@@ -1,5 +1,8 @@
 # Standardized Workspace Types
 ## EC2-Windows
+
+![workspace-windows](res/img/workspace-ec2-windows.PNG)
+
 This is the standardized windows virtual workspaces with various memory and computation configurations we offer to fulfill different analytic needs. The features of this workspace is as follows: 
 - Version 6.3
 - An EC2 Windows instance with RDP access
@@ -42,6 +45,9 @@ WinFsp 2021
 ```
 
 ## EC2-Linux
+
+![workspace-linux](res/img/workspace-ec2-linux.PNG)
+
 This is the standardized linux virtual workspaces with various memory and computation configurations we offer to fulfill different analytic needs. The features of this workspace is as follows: 
 - Version 6.1
 - An EC2 Linux instance with SSH access
@@ -56,6 +62,9 @@ This is the standardized linux virtual workspaces with various memory and comput
 
 
 ## AWS-Sagemaker-Notebook
+
+![workspace-sagemaker](res/img/workspace-sagemaker-jupyter.PNG)
+
 This is the web-based Jupyter Notebook workspace utilizing AWS Sagemaker service (AWS managed service so we don't have control over the underlying computing nodes). The features of this workspace is as follows: 
 - Version 2.1
 - TensorFlow
@@ -69,7 +78,10 @@ This is the web-based Jupyter Notebook workspace utilizing AWS Sagemaker service
 
 **Please proceed with caution with all specialized workspace types, as it may incur much higher costs. We highly recommend you to consult with someone from our engineer team to identify the most appropriate workspace type for your analysis**
 
-## EC2-Windows-SAS
+## EC2-Special-SAS
+
+![workspace-windows-sas](res/img/workspace-ec2-windows-sas.PNG)
+
 This is a specialized windows virtual workspaces with SAS pre-installed (central lincense). Due to existing SAS-dependent workloads with high demands on memory and storage, we have offered more memory-intensitve EC2 instances beyond the standardized workspace types, which may also incur higher costs. The features of this workspace is as follows: 
 - Version 6.2
 - All features from the standardized windows workspace
@@ -124,7 +136,10 @@ SAS Studio 3.81 Single-User Edition
 SnowflakeODBCDriver64Bit
 ```
 
-## EC2-Windows-CLAMP
+## EC2-Special-CLAMP
+
+![workspace-windows-clamp](res/img/workspace-ec2-windows-clamp.PNG)
+
 This is a specialized windows virtual workspaces with CLAMP pre-installed (central lincense). CLAMP is a licensed natural language processing tool that can be both run by GUI or CLI. Due to existing CLAMP-dependent workloads with high demands on memory and storage, we have offered more memory-intensitve EC2 instances beyond the standardized workspace types, which may also incur higher costs. The features of this workspace is as follows: 
 - Version 6.2
 - All features from the standardized windows workspace
