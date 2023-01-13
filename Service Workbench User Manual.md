@@ -41,6 +41,9 @@ There are three pre-defined roles can be used to manage an organization study: â
 
 ## What is a Workspace? 
 A **Workspace** is a **virtual machine** or **computing instance**, where you can deploy a linux, windows or sagemaker instance to use your favorite analytic tool to analyze the data. You can either create a stand-alone workspace, or to associate it with an existing study. Associating workspace with a study will enable the creation of shared and persistent storage space. We have pre-configured the following 6 templated workspace types for research use, 3 standard workspaces for general use and 2 specialized workspace with licensed software: 
+
+![workspace-type-overview](res/img/workspace-type-overview.PNG)
+
 - Standard workspace types include:
     - Linux Virtual Machine ("EC2-Linux")
     - Windows Virtual Machine ("EC2-Windows")
@@ -49,7 +52,7 @@ A **Workspace** is a **virtual machine** or **computing instance**, where you ca
     - Windows Virtual Machine with SAS 9.4 (enterprise license) preinstalled ("EC2-Special-SAS")
     - Windows Virtual Machine with [CLAMP](https://clamp.uth.edu/) Software preinstalled ("EC2-Special-CLAMP")
     
-A complete list of configuration details and softwares installed for each workspace type can be found in [Serview Work] wiki page. 
+A complete list of configuration details and softwares installed for each workspace type can be found in the _[Service Workbench Workspace Types](https://github.com/gpcnetwork/grouse-cms/wiki/Service-Workbench-Workspace-Types)_ wiki page. 
 
 ### Launch a Workspace
 There are currently three types of workspace that can be launched for any study. For each workspace type, we provisioned multipled types of instances with different levels of memory and computational power. It is always highly recommended to deploy a workspace under a study for presistent storage: 
