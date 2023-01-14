@@ -1,4 +1,5 @@
 **User Manuals**
+* [GROUSE Access Request Process](https://github.com/gpcnetwork/grouse-cms/wiki/Access-Request-Process)
 * [Snowflake Database User Manual](https://github.com/gpcnetwork/grouse-cms/wiki/Snowflake-GROUSE-User-Manual)
 * [AWS Service Workbench User Manual](https://github.com/gpcnetwork/grouse-cms/wiki/Service-Workbench-User-Manual)
 * [GROUSE Access Request Process](https://github.com/gpcnetwork/grouse-cms/wiki/Access-Request-Process)
