@@ -15,7 +15,7 @@ Step 3: Research Opportunity Assessment – Based on the final GROUSE service mo
 - Letter of Support template (optional)
 
 <table><tr><td>
-<i>Note: that both “GROUSE Use” service models don’t require ROA assessment, as it is already pre-approved by sites in GPC DSA and GROUSE DUA. But we still require a DROC request to seek endorsement from relevant GPC working groups.</i>
+<i>Note: that both “GROUSE Use” service models don’t require ROA assessment but endorsement from ROA committee, as it is already pre-approved in GPC DSA, GROUSE DUA and amendments. But we still require a DROC request to seek endorsement from relevant GPC working groups.</i>
 </td></tr></table>
 
 Step 4: GPC DROC request – Upon ROA approval, researcher will need to submit DROC request to engage all or a subset of target GPC sites. Note that GPC sites can still opt out at this step, which may affect final site budget.  
