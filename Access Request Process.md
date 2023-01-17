@@ -9,10 +9,10 @@ Step 2: Study Scope Preview – Submit the Aim page (or equivalent narrative) to
 Step 3: Research Opportunity Assessment – Based on the final GROUSE service model determined from last step, GPC Committee (e.g., GPC PMO) will provide site budget and SOW templates for researchers to complete and submit with ROA request. (Review by ROA, ~14 days)
 - Completion of ROA Request form: 
 > https://showmeportal.missouri.edu/redcap/surveys/?s=RHRHLFC8FFF7THHM  
-- Aim page
-- Site scope of work
-- Site budget
-- Letter of Support template (optional)
+- Aim page (required)
+- Site scope of work (required)
+- Site budget (required)
+- Letter of Support template (optional but recommended)
 
 <table><tr><td>
 <i>Note: that both “GROUSE Use” service models don’t require ROA assessment but endorsement from ROA committee, as it is already pre-approved in GPC DSA, GROUSE DUA and amendments. But we still require a DROC request to seek endorsement from relevant GPC working groups.</i>
@@ -21,9 +21,9 @@ Step 3: Research Opportunity Assessment – Based on the final GROUSE service mo
 Step 4: GPC DROC request – Upon ROA approval, researcher will need to submit DROC request to engage all or a subset of target GPC sites. Note that GPC sites can still opt out at this step, which may affect final site budget.  
 - Completion of DROC Request form: 
 > https://showmeportal.missouri.edu/redcap/surveys/?s=TMME39DF9DC773YM 
-- Aim page
+- Aim page (required)
 - Site scope of work (optional if under master GROUSE IRB and endorsed by corresponding WG)
-- IRB or Non-human-subject determination letter from PI site (optional for Co-I site)
+- IRB or Non-human-subject determination letter from PI site (optional if under master GROUSE IRB and endorsed by corresponding WG; optional for Co-I site)
 
 <table><tr><td>
 <i>Note: you only need to submit one DROC request for one project. For adding study team members to existing and approved DROC request, you will just need to submit a new GROUSE Access Request for each new team member.</i>
