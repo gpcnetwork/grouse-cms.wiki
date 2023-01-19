@@ -1,6 +1,7 @@
 # Main CDM Database - `GROUSE_DEID_DB` or `GROUSE_DEID_DB`
 ## Schema - `CMS_PCORNET_CDM` 
-Secure views of PCORnet CDM derived from **CMS RIF files**
+Secure views of PCORnet CDM derived from **CMS RIF files** and other relevant public files (e.g., ACS tables)
+
 |CDM View|Beneficiary #|Encounter #|Observation #|Other Identifier #|
 |--------|-------------|-----------|-------------|------------------|
 |V_DEID_ADDRESS_GEOCODE|NA|NA|5,461,243|5,460,901(addressid); 163,511(geocodeid, census block group)|
@@ -15,7 +16,8 @@ Secure views of PCORnet CDM derived from **CMS RIF files**
 |V_DEID_OBS_COMM|NA|NA|2,929,412|218,564(obscomm_geocodeid)|
 
 ## Schema - `PCORNET_CDM_<XX>`
-Secure views of PCORnet CDM derived from **GPC sites' electronic medical records**. `<XX>` represents site's abbreviation (ALLINA, IHC, KUMC, MCRI, MCW, MU, UIOWA, UNMC, UTHOUSTON, UTHSCSA, UTSW, UU, WASHU) and the checkbox
+Secure views of PCORnet CDM derived from **GPC sites' electronic medical records**. `<XX>` represents site's abbreviation (ALLINA, IHC, KUMC, MCRI, MCW, MU, UIOWA, UNMC, UTHOUSTON, UTHSCSA, UTSW, UU, WASHU) and following table provides an overview of CDM table availabilities for each site.
+
 |CDM View*|ALLINA|IHC|KUMC|MCRI|MCW|MU|UIOWA|UNMC|UTHOUSTON|UTHSCSA|UTSW|UU|WASHU|
 |---------|------|---|----|----|---|--|-----|----|---------|-------|----|--|-----|
 |V_DEID_CONDITION|C|C|C|C|C|C|C|C|C|C|C|C|C|
