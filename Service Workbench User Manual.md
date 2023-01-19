@@ -15,6 +15,9 @@ You should be able to see the following landing page and log into the service wo
 *Note: you will be re-directed to the AWS SSO log-in page to sign into your service workbench page. If not re-directed, that usually suggests that your current AWS session hasn’t expired.*
 
 After successfully loggin in, the home page of your AWS SWB space looks like the following with 4 sub-sections found on the sidebar: 
+
+![swb-home-page](res/img/home-page.png)
+
 - Dashboard: default home page to show your computational spending over the past 30 days
 - SSH Keys: SSH keys generation for linux workspace log-in
 - Studies: Navigate to create or access My Study, Organization Study or Open Data study. 
@@ -25,13 +28,13 @@ After successfully loggin in, the home page of your AWS SWB space looks like the
 
 # Studies and Workspaces
 ## What is a Study? 
-A **Study** is a mechanism **creating a shared storage space (i.e. s3 bucket)** accessible by multiple workspaces. We recommend to always start with creating a study and associate workspace with studies (if a study was not created by admin and assigned to you). However, you may skip the study creation study to start a stand-alone workspace (note that your data will not be sharable with others without associating with study). There are two types of study: **My Study** and **Organization Study**. 
+A **Study** is a mechanism **creating a shared and persistent storage space (i.e. s3 bucket)** accessible by multiple workspaces and/or multiple users. However, you may skip the study creation study to start a stand-alone workspace. But note that the stand-alone workspace will only have non-persistent storage (i.e. ephemeral storage), which will cannot be recovered if your workspace gets terminated on purpose or due to other system issue. There are two types of study: **My Study** and **Organization Study**. 
 
-**My Study** is an individual study which is only visible to the creator. Following the steps show in the figure below to create a My Study.
+**My Study** creates an individual study data storage space which is only visible to the creator. Following the steps show in the figure below to create a My Study.
 
 ![my-study](res/img/my-study.png)
 
-**Organization Study** could involve multiple approved users to collaborate on a study by accessing a shared storage space. *Note that SWB administrators may have pre-created an Organization Study for you based on your request.* However,you may still create your organizaion study, which may require additional parameters. 
+**Organization Study** creates a shared study data storage space accessible by multiple approved users to collaborate. **Most of the time, SWB administrators should have pre-created an Organization Study for you based on your request.** However,you may still create your organizaion study if needed, which may require additional parameters as shown below: 
 
 ![org-study](res/img/org-study.png)
 
@@ -40,14 +43,19 @@ There are three pre-defined roles can be used to manage an organization study: �
 ![org-study-role](res/img/org-study-role.png)
 
 ## What is a Workspace? 
-A **Workspace** is a **virtual machine** or **computing instance**, where you can deploy a linux, windows or sagemaker instance to use your favorite analytic tool to analyze the data. You can either create a stand-alone workspace, or to associate it with an existing study. Associating workspace with a study will enable the creation of shared and persistent storage space. We have pre-configured the following 6 templated workspace types for research use, 3 standard workspaces for general use and 2 specialized workspace with licensed software: 
+A **Workspace** is a **virtual machine** or **computing instance**, where you can deploy a linux, windows or sagemaker instance to use your favorite analytic tool to analyze the data. There are two ways to create your workspace:
+a) create a **study-associated workspace (highly recommended)**: associating workspace with a study will enable the creation of shared and persistent storage space. 
+OR 
+b) create a stand-alone workspace: such workspace will not have persistent storage and you may risking loosing all of your data if the workspace gets terminated for any reason; 
+
+We have pre-configured the following 6 templated workspace types for research use, 3 standard workspaces for general use and 2 specialized workspace with licensed software: 
 
 ![workspace-type-overview](res/img/workspace-type-overview.PNG)
 
 - Standard workspace types include:
-    - Linux Virtual Machine ("EC2-Linux")
     - Windows Virtual Machine ("EC2-Windows")
     - Web-based Jupyter Notebook ("AWS-Sagemaker-Notebook")
+    - Linux Virtual Machine ("EC2-Linux")
 - Specialised workspce types include: 
     - Windows Virtual Machine with SAS 9.4 (enterprise license) preinstalled ("EC2-Special-SAS")
     - Windows Virtual Machine with [CLAMP](https://clamp.uth.edu/) Software preinstalled ("EC2-Special-CLAMP")
@@ -62,6 +70,34 @@ There are currently three types of workspace that can be launched for any study.
 ![workspace2](res/img/workspace2.png)
 
 ************************************************
+
+### Launch a Windows Workspace
+Windows workspace are deployed using remote desktop protocol (RDP) under service workbench. If you are using a windows machine, RDP comes with the OS system. If your operating system (OS) is macOS, then you will need to install a RDP client.
+
+#### Workspace Parameters
+Once a windows workspace has been successfully provisioned for your study, you will be provided with RDP launching parameters as follows:
+
+![workspace-windows-param](res/img/workspace-windows-param.png)
+
+#### Remote Desktop Connection
+If you are a windows user, type “RDP” in the search box on taskbar and open a new Remote Desktop Connection session as shown in the figures below:
+
+![workspace-windows-rdp1](res/img/workspace-windows-rdp1.png)
+
+![workspace-windows-rdp2](res/img/workspace-windows-rdp2.png)
+
+It would take around ~20 minutes for the remote desktop to launch. When you first launch the remote desktop session, it will ask for a network option **“Do you want to allow your PC to be discoverable by other PCs and devices on this network?“** - choose **“Yes”** to make it discoverable, so that you will be able to log back in next time. 
+
+![workspace-windows-discoverable](res/img/workspace-windows-discoverable.png)
+
+************************************************
+
+### Launch a SageMaker Notebook
+
+The Python workspace will be deployed as a Jupyter notebook fully managed by AWS SageMaker service. For more information, see the [SageMaker Getting Started Guide](https://docs.aws.amazon.com/sagemaker/latest/dg/gs-console.html) 
+
+
+***************************************************************************
 
 ### Launch a Linux Workspace
 #### Linux CLI
@@ -123,34 +159,6 @@ Note that the `[path-to-ssh-key]` is by default at `/home/mobaxterm/.ssh/(keynam
 
 ************************************************
 
-### Launch a Windows Workspace
-Windows workspace are deployed using remote desktop protocol (RDP) under service workbench. If you are using a windows machine, RDP comes with the OS system. If your operating system (OS) is macOS, then you will need to install a RDP client.
-
-#### Workspace Parameters
-Once a windows workspace has been successfully provisioned for your study, you will be provided with RDP launching parameters as follows:
-
-![workspace-windows-param](res/img/workspace-windows-param.png)
-
-#### Remote Desktop Connection
-If you are a windows user, type “RDP” in the search box on taskbar and open a new Remote Desktop Connection session as shown in the figures below:
-
-![workspace-windows-rdp1](res/img/workspace-windows-rdp1.png)
-
-![workspace-windows-rdp2](res/img/workspace-windows-rdp2.png)
-
-It would take around ~20 minutes for the remote desktop to launch. When you first launch the remote desktop session, it will ask for a network option **“Do you want to allow your PC to be discoverable by other PCs and devices on this network?“** - choose **“Yes”** to make it discoverable, so that you will be able to log back in next time. 
-
-![workspace-windows-discoverable](res/img/workspace-windows-discoverable.png)
-
-************************************************
-
-### Launch a SageMaker Notebook
-
-The Python workspace will be deployed as a Jupyter notebook fully managed by AWS SageMaker service. For more information, see the [SageMaker Getting Started Guide](https://docs.aws.amazon.com/sagemaker/latest/dg/gs-console.html) 
-
-
-************************************************
-
 ### Whitelist IP Addresses
 If you want to work on the same workspace but from different location (thus different IP address), you will need to whitelist your new IP address using the `Edit CIDRs` option. To minimize risk, we highly recommend you to always clear up old IP addresses and add current one below launching any workspace. 
 
@@ -179,6 +187,7 @@ To compare and verify study data between the cloud bucket and a workspace sync d
 4. If there are any discrepancies, you can use the Upload Files button within the SWB web interface to manually back up any files that have not synchronized.
 
 ************************************************
+
 ## Standard Operating Procedure (SOP)
 
 -   No cell (e.g. admittances, discharges, patients, services) 10 or less may be displayed outside of the provisioned AWS computing environment. Also, no use of percentages or other mathematical formulas may be used if they result in the display of a cell 10 or less.
