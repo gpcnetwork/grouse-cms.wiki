@@ -30,18 +30,18 @@ We design three primary roles following the key separation factor of "accessibil
 
 ## User Manuals
 We have put together a set of reference and training material organized into the following wiki pages:  
-- [Snowflake Database User Manual](https://github.com/gpcnetwork/grouse-cms/wiki/Snowflake_Database_User_Manual)
-- [AWS Service Workbench User Manual](https://github.com/gpcnetwork/grouse-cms/wiki/AWS_Service_Workbench_User_Manual)
-- [GROUSE Access Request Process](https://github.com/gpcnetwork/grouse-cms/wiki/GROUSE_Access_Request_Process)
+- [Snowflake Database User Manual](https://github.com/gpcnetwork/grouse-cms/wiki/Snowflake-Database-User-Manual)
+- [AWS Service Workbench User Manual](https://github.com/gpcnetwork/grouse-cms/wiki/AWS-Service-Workbench-User-Manual)
+- [GROUSE Access Request Process](https://github.com/gpcnetwork/grouse-cms/wiki/GROUSE-Access-Request-Process)
 
 ## Technical Documents
 We will continue to publish technical documents to demystify the data provenance and lineage (e.g., extract, load, transformation, linkage and deidentification processes) to better serve the research purposes: 
-- [Technical Documents on Data Transformation](https://github.com/gpcnetwork/grouse-cms/wiki/Transform_CMS_RIF_files_into_PCORnet_CDM)
-- [Technical Documents on Data Linkage and Deidentification](https://github.com/gpcnetwork/grouse-cms/wiki/Linkage_and_Deidentification)
+- [Technical Documents on Data Transformation](https://github.com/gpcnetwork/grouse-cms/wiki/Transform-CMS-RIF-files-into-PCORnet-CDM)
+- [Technical Documents on Data Linkage and Deidentification](https://github.com/gpcnetwork/grouse-cms/wiki/Linkage-and-Deidentification)
 
 ## Frequent Q&A
-- [Database Catalog](https://github.com/gpcnetwork/grouse-cms/wiki/Database_Catalog): _You may only be given access to a subset of the listed data schemas approved (DROC) for the use of the study following "minimally necessary dataset" principle_
-- [Other Frequent Q&A](https://github.com/gpcnetwork/grouse-cms/wiki/Frequent_Q&A)
+- [Source Data Catalog](https://github.com/gpcnetwork/grouse-cms/wiki/Source-Data-Catalog): -You may only be given access to a subset of the listed data schemas approved (DROC) for the use of the study following "minimally necessary dataset" principle-
+- [Other Frequent Q&A](https://github.com/gpcnetwork/grouse-cms/wiki/Frequent-Q&A)
 
 
 

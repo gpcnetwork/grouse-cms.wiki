@@ -1,16 +1,18 @@
 # Main CDM Database - `GROUSE_DEID_DB` or `GROUSE_DEID_DB`
 ## Schema - `CMS_PCORNET_CDM` 
 Secure views of PCORnet CDM derived from **CMS RIF files**
-|CDM View|Individual # (%)|Encounter #|Observation #|
-|--------|----------------|-----------|-------------|
-|V_DEID_ADDRESS_HISTORY||NA||
-|V_DEID_DEATH||NA||
-|V_DEID_DEMOGRAPHIC||NA||
-|V_DEID_DIAGNOSIS||||
-|V_DEID_DISPENSING||||
-|V_DEID_ENCOUNTER||||
-|V_DEID_ENROLLMENT||NA||
-|V_DEID_PROCEDURES||||
+|CDM View|Beneficiary #|Encounter #|Observation #|Other Identifier #|
+|--------|-------------|-----------|-------------|------------------|
+|V_DEID_ADDRESS_GEOCODE|NA|NA|5,461,243|5,460,901 (addressid); 163,511(geocodeid, census block group)|
+|V_DEID_ADDRESS_HISTORY|13,734,584|NA|52,616,257|5,453,172(addressid)|
+|V_DEID_DEATH|2,653,304|NA|2,653,304||
+|V_DEID_DEMOGRAPHIC|13,735,779|NA|13,735,779||
+|V_DEID_DIAGNOSIS|||||
+|V_DEID_DISPENSING|||||
+|V_DEID_ENCOUNTER|||||
+|V_DEID_ENROLLMENT||NA|||
+|V_DEID_PROCEDURES|||||
+|V_DEID_OBS_COMM|NA|NA|||
 
 ## Schema - `PCORNET_CDM_<XX>`
 Secure views of PCORnet CDM derived from **GPC sites' electronic medical records**. `<XX>` represents site's abbreviation (ALLINA, IHC, KUMC, MCRI, MCW, MU, UIOWA, UNMC, UTHOUSTON, UTHSCSA, UTSW, UU, WASHU) and the checkbox
@@ -18,22 +20,22 @@ Secure views of PCORnet CDM derived from **GPC sites' electronic medical records
 |---------|------|---|----|----|---|--|-----|----|---------|-------|----|--|-----|
 |V_DEID_CONDITION|C|C|C|C|C|C|C|C|C|C|C|C|C|
 |V_DEID_DEATH|C|C|C|C|C|C|C|C|C|C|C|C|C|
-|V_DEID_DEATH_CAUSE||||||||||||||
+|V_DEID_DEATH_CAUSE|N|N|N|N|N|N|N|N|N|N|N|N|N|
 |V_DEID_DEMOGRAPHIC|C|C|C|C|C|C|C|C|C|C|C|C|C|
-|V_DEID_DIAGNOSIS||||||||||||||
-|V_DEID_DISPENSING||||||||||||||
-|V_DEID_ENCOUNTER||||||||||||||
-|V_DEID_ENROLLMENT||||||||||||||
-|V_DEID_IMMUNIZATION||||||||||||||
-|V_DEID_LAB_RESULT_CM||||||||||||||
-|V_DEID_MED_ADMIN||||||||||||||
-|V_DEID_OBS_CLIN||||||||||||||
-|V_DEID_OBS_GEN||||||||||||||
-|V_DEID_PCORNET_TRIAL||||||||||||||
-|V_DEID_PRESCRIBING||||||||||||||
-|V_DEID_PROCEDURES||||||||||||||
-|V_DEID_PRO_CM||||||||||||||
-|V_DEID_VITAL||||||||||||||
+|V_DEID_DIAGNOSIS|C|C|C|C|C|C|C|C|C|C|C|C|C|
+|V_DEID_DISPENSING|C|C|C|C|C|C|C|C|C|C|C|C|C|
+|V_DEID_ENCOUNTER|C|C|C|C|C|C|C|C|C|C|C|C|C|
+|V_DEID_ENROLLMENT|C|C|C|C|C|C|C|C|C|C|C|C|C|
+|V_DEID_IMMUNIZATION|N|N|N|N|N|N|N|N|N|N|N|N|N|
+|V_DEID_LAB_RESULT_CM|C|C|C|C|C|C|C|C|C|C|C|C|C|
+|V_DEID_MED_ADMIN|C|C|C|C|C|C|C|C|C|C|C|C|C|
+|V_DEID_OBS_CLIN|C|C|C|C|C|C|C|C|C|C|C|C|C|
+|V_DEID_OBS_GEN|N|N|N|N|N|N|N|N|N|N|N|N|N|
+|V_DEID_PCORNET_TRIAL|P|P|P|P|P|P|P|P|P|P|P|P|P|
+|V_DEID_PRESCRIBING|C|C|C|C|C|C|C|C|C|C|C|C|C|
+|V_DEID_PROCEDURES|C|C|C|C|C|C|C|C|C|C|C|C|C|
+|V_DEID_PRO_CM|N|N|N|N|N|N|N|N|N|N|N|N|N|
+|V_DEID_VITAL|C|C|C|C|C|C|C|C|C|C|C|C|C|
 
 * C: consistently populated
 * P: partially populated
