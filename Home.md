@@ -32,7 +32,7 @@ We design three primary roles following the key separation factor of "accessibil
 We have put together a set of reference and training material organized into the following wiki pages:  
 - [Snowflake Database User Manual](https://github.com/gpcnetwork/grouse-cms/wiki/Snowflake-Database-User-Manual)
 - [AWS Service Workbench User Manual](https://github.com/gpcnetwork/grouse-cms/wiki/AWS-Service-Workbench-User-Manual)
-- [GROUSE Access Request Process](https://github.com/gpcnetwork/grouse-cms/wiki/GROUSE-Access-Request-Process)
+- [GROUSE Access Request Process](https://github.com/gpcnetwork/grouse-cms/wiki/Access-Request-Process)
 
 ## Technical Documents
 We will continue to publish technical documents to demystify the data provenance and lineage (e.g., extract, load, transformation, linkage and deidentification processes) to better serve the research purposes: 
