@@ -9,7 +9,8 @@ An acctivation email should be sent to your registering email account with instr
 ![snowflake-classic-mfa](res/img/snowflake-classic-mfa.PNG)
 
 ```
-[Important Note] It is REQUIRED to enroll in MFA with your snowflake account. Failing to set it up may result in account termination. 
+[Important Note] It is REQUIRED to enroll in MFA with your snowflake account. 
+Failing to set it up may result in account termination. 
 ```
 
 # Swnoflake Web Interface
@@ -26,7 +27,7 @@ For a much improved coding experience (e.g., autocompletion, user dashboard, dat
 
 Once switching over, you will be asked to set Snowsight console as your default user interface (UI). Alternatively, you can also set it up from Snowsight/Profile: 
 
-![snowflake-snowsight-set-default-console](res/omg/snowflake-snowsight-set-default-console.PNG)
+![snowflake-snowsight-set-default-console](res/img/snowflake-snowsight-set-default-console.png)
 
 We will assume using Snowsight user interface for the remainder of this training manual.  
 
@@ -41,7 +42,7 @@ Snowflake uses roles to manage user access to different application component, d
 
 *Switch Role at account level*
 
-![snowflake-snowsight-worksheet-setup](res/img/snowflake-snowsight-worksheet-setup.PNG)
+![snowflake-snowsight-worksheet-setup](res/img/snowflake-snowsight-worksheet-setup.png)
 
 *Switch Role at worksheet level*
 All new worksheet will automatically inherit account role, but you can still change role at worksheet level but simply running the following DCL command: 
@@ -59,7 +60,7 @@ A virtual warehouse, often referred to simply as a “`warehouse`”, is a clust
 ## Database, Schema, Table/View
 Databases and schemas are used to organize data stored in Snowflake:
 
-![snowflake-storage-object](res/img/snowflake-storage-object.PNG)
+![snowflake-storage-object](res/img/snowflake-storage-object.png)
 
 - A database is a logical grouping of schemas. Each database belongs to a single Snowflake account.
 - A schema is a logical grouping of database objects (tables, views, etc.). Each schema MUST belong to a single database (or, you won't be able to create schema without an existing database)
