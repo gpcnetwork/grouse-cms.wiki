@@ -13,6 +13,8 @@ An acctivation email should be sent to your registering email account with instr
 Failing to set it up may result in account termination. 
 ```
 
+*******************************************************************************
+
 # Swnoflake Web Interface
 There are two Snowflake web interface available to use:  
 - Snowsight (recommended)
@@ -35,7 +37,9 @@ We will assume using Snowsight user interface for the remainder of this training
 Snowflake also provide a command line interface (CLI), [SnowSQL](https://docs.snowflake.com/en/user-guide/snowsql.html), which run on the Snowflake Connector for Python. SnowSQL requires installation of an application on your host machine and running CLI scripts to start, configure and execute queries. However, for easy start, we recommend using the web interface. For more instructions on using SnowSQL, please go to the [Snowflake Documentation - SnowSQL (CLI Client)](https://docs.snowflake.com/en/user-guide/snowsql.html) for more information. 
 
 ## Optional - Snowflake Extension for VSC
-If you use [Visual Studio Code (VS code)](https://code.visualstudio.com/) as developer IDE, snowflake also provides an extension for directly executing queries in VS code. Please go to [Snowflake Documentation - Snowflake Extension for Visual Studio Code](https://docs.snowflake.com/en/user-guide/vscode-ext.html) 
+If you use [Visual Studio Code (VS code)](https://code.visualstudio.com/) as developer IDE, snowflake also provides an extension for directly executing queries in VS code. Please go to [Snowflake Documentation - Snowflake Extension for Visual Studio Code](https://docs.snowflake.com/en/user-guide/vscode-ext.html) for more implementation details.
+
+*******************************************************************************
 
 # Role-based Access Control
 Snowflake uses roles to manage user access to different application component, data, and worksheets. You can switch role at two different level: a) account level; b) worksheet level. 
@@ -44,12 +48,15 @@ Snowflake uses roles to manage user access to different application component, d
 
 ![snowflake-snowsight-worksheet-setup](res/img/snowflake-snowsight-worksheet-setup.png)
 
-*Switch Role at worksheet level*
+*Switch Role at worksheet level*                
+
 All new worksheet will automatically inherit account role, but you can still change role at worksheet level but simply running the following DCL command: 
 
 ```
 use role PUBLIC; -- change to PUBLIC role
 ```
+
+*******************************************************************************
 
 # Snowflake Database Objects
 Snowflake provides the following classes of objects for managing storage and computing resources: 
@@ -66,7 +73,7 @@ Databases and schemas are used to organize data stored in Snowflake:
 - A schema is a logical grouping of database objects (tables, views, etc.). Each schema MUST belong to a single database (or, you won't be able to create schema without an existing database)
 - Tables and views are the primary objects created and maintained in database schemas. Each table or view MUST belong to a single schema (or, you won't be able to create table without an existing schema). 
 
-Source database linked below catalogs contains more details on all data views contained in GROUSE: 
+Source data catalogs linked below contains more details on all data views contained in GROUSE: 
 
 > [GROUSE Source Data Catalog](https://github.com/gpcnetwork/grouse-cms/wiki/Source-Data-Catalog)
 
