@@ -67,6 +67,6 @@ Databases and schemas are used to organize data stored in Snowflake:
 
 Source database linked below catalogs contains more details on all data views contained in GROUSE: 
 
-> []() 
+> [GROUSE Source Data Catalog](https://github.com/gpcnetwork/grouse-cms/wiki/Source-Data-Catalog)
 
 However, you may only have access to a subset of them depending on which sites have agreed to provide data to support your study as summaried in corresponding DROC request. 
