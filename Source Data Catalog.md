@@ -1,4 +1,7 @@
-# Main CDM Database - `GROUSE_DEID_DB` or `GROUSE_DEID_ANALYTICS_DB_DROCxxx`
+# Main CDM Database 
+## - `GROUSE_DEID_DB` (full dataset, accessible by GROUSE_ROLE_C_ANALYTICS); OR 
+## - `GROUSE_DEID_ANALYTICS_DB_DROCxxx` (study-specific dataset, accessible by GROUSE_ROLE_C_ANALYTICS_DROCxxx)
+
 ## Schema - `CMS_PCORNET_CDM` 
 Secure views of PCORnet CDM derived from **CMS RIF files** and other relevant public files (e.g., ACS tables)
 
