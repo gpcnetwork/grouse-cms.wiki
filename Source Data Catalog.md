@@ -1,18 +1,18 @@
 # Main CDM Database 
 The main source GROUSE database may be presented to you in slightly different way depending on your final approved role, described as below: 
 
-|Database Name|Data Type|Role Accessible|
-|-------------|---------|---------------|
-|**GROUSE_DEID_DB**|full dataset|`GROUSE_ROLE_C_ANALYTICS`|
-|**GROUSE_DEID_ANALYTICS_DB_DROCxxx**|study-specific dataset|`GROUSE_ROLE_C_ANALYTICS_DROCxxx`|
+|Source Database Name|Dataset Type|Role Accessible|Notes|
+|--------------------|------------|---------------|-----|
+|**GROUSE_DEID_DB**|full dataset|`GROUSE_ROLE_C_ANALYTICS`|NOT Allow Writing in the Same Database|
+|**GROUSE_DEID_ANALYTICS_DB_DROCxxx**|study-specific dataset|`GROUSE_ROLE_C_ANALYTICS_DROCxxx`|Allow Writing in the Same Database|
 
 ***************************************************************************
 
 ## Schema - `CMS_PCORNET_CDM` 
 Secure views of PCORnet CDM derived from **CMS RIF files** and other relevant public files (e.g., ACS tables)
 
-|CDM View|Beneficiary #|Encounter #|Observation #|Other Identifier #|
-|--------|-------------|-----------|-------------|------------------|
+|CDM View|Beneficiary#|Encounter#|Observation#|Other-Identifier#|
+|--------|------------|----------|------------|-----------------|
 |V_DEID_ADDRESS_GEOCODE|NA|NA|5,461,243|5,460,901(addressid); 163,511(geocodeid, census block group)|
 |V_DEID_ADDRESS_HISTORY|13,734,584|NA|52,616,257|5,453,172(addressid)|
 |V_DEID_DEATH|2,653,304|NA|2,653,304||
