@@ -1,6 +1,12 @@
 # Main CDM Database 
-## - `GROUSE_DEID_DB` (full dataset, accessible by GROUSE_ROLE_C_ANALYTICS); OR 
-## - `GROUSE_DEID_ANALYTICS_DB_DROCxxx` (study-specific dataset, accessible by GROUSE_ROLE_C_ANALYTICS_DROCxxx)
+The main source GROUSE database may be presented to you in slightly different way depending on your final approved role, described as below: 
+
+|Database Name|Data Type|Role Accessible|
+|-------------|---------|---------------|
+|**GROUSE_DEID_DB**|full dataset|`GROUSE_ROLE_C_ANALYTICS`|
+|**GROUSE_DEID_ANALYTICS_DB_DROCxxx**|study-specific dataset|`GROUSE_ROLE_C_ANALYTICS_DROCxxx`|
+
+***************************************************************************
 
 ## Schema - `CMS_PCORNET_CDM` 
 Secure views of PCORnet CDM derived from **CMS RIF files** and other relevant public files (e.g., ACS tables)
@@ -15,8 +21,10 @@ Secure views of PCORnet CDM derived from **CMS RIF files** and other relevant pu
 |V_DEID_DISPENSING|9,786,772|NA|1,654,128,154|1,244,219(prescriberid)|
 |V_DEID_ENCOUNTER|11,754,850|792,539,447|794,929,636|1,138,901(providerid)|
 |V_DEID_ENROLLMENT|13,667,433|NA|38,435,909||
-|V_DEID_PROCEDURES|||| (providerid)|
+|V_DEID_PROCEDURES|11,646,026|796,462,370|4,975,926,639|1,166,530(providerid)|
 |V_DEID_OBS_COMM|NA|NA|2,929,412|218,564(obscomm_geocodeid)|
+
+***************************************************************************
 
 ## Schema - `PCORNET_CDM_<XX>`
 Secure views of PCORnet CDM derived from **GPC sites' electronic medical records**. `<XX>` represents site's abbreviation (ALLINA, IHC, KUMC, MCRI, MCW, MU, UIOWA, UNMC, UTHOUSTON, UTHSCSA, UTSW, UU, WASHU) and following table provides an overview of CDM table availabilities for each site.
@@ -45,6 +53,8 @@ Secure views of PCORnet CDM derived from **GPC sites' electronic medical records
 * C: consistently populated
 * P: partially populated
 * N: not populated/empty
+
+***************************************************************************
 
 # Auxciliary Databases
 |Database|Schema|Object|Name|Description|
