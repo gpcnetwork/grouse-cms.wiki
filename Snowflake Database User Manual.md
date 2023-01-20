@@ -19,9 +19,13 @@ Failing to set it up may result in account termination.
 There are two Snowflake web interface available to use:  
 - Snowsight (recommended)
 - Classic (default)
-When you first log in to snowflake, you will land on the Classic console to get the MFA setup there: 
+When you first log in to snowflake, you may land on the Classic console where you can get the MFA set up as below: 
 
-![snowflake-classic-worksheet](res/img/snowflake-classic-worksheet.PNG)
+![snowflake-classic-mfa](res/img/snowflake-classic-mfa.PNG)
+
+In near future, this classic console will be isolated and completed replaced by the Snowsight interface, where you can also get the MFA set up following the steps below: 
+
+![snowflake-snowsight-mfa](res/img/snowflake-snowsight-mfa.png)
 
 For a much improved coding experience (e.g., autocompletion, user dashboard, data visualization), we highly recommend using the Snowsight console for query development. Switching to Snowflake console is just a simple click of the Snowsight icon (you may also be prompted to log in again): 
 
