@@ -3,31 +3,15 @@ Snowflake is a cloud-based data warehouse solution we leveraged to manage our re
 
 > https://jl41563.us-east-2.aws.snowflakecomputing.com/
 
-# Account Activation and MFA setup
-An acctivation email should be sent to your registering email account with instructions on setting up password and MFA. Snowflake allow any user to self-enroll in MFA, which can be completed through the classic web interface:  
-
-![snowflake-classic-mfa](res/img/snowflake-classic-mfa.PNG)
-
-```
-[Important Note] It is REQUIRED to enroll in MFA with your snowflake account. 
-Failing to set it up may result in account termination. 
-```
-
 *******************************************************************************
 
 # Swnoflake Web Interface
 There are two Snowflake web interface available to use:  
-- Snowsight (recommended)
-- Classic (default)
-When you first log in to snowflake, you may land on the Classic console where you can get the MFA set up as below: 
+- Classic (default): when you first log in to snowflake, you may land on the Classic console: 
 
-![snowflake-classic-mfa](res/img/snowflake-classic-mfa.PNG)
+![snowflake-classic-worksheet](res/img/snowflake-classic-worksheet.PNG)
 
-In near future, this classic console will be isolated and completed replaced by the Snowsight interface, where you can also get the MFA set up following the steps below: 
-
-![snowflake-snowsight-mfa](res/img/snowflake-snowsight-mfa.png)
-
-For a much improved coding experience (e.g., autocompletion, user dashboard, data visualization), we highly recommend using the Snowsight console for query development. Switching to Snowflake console is just a simple click of the Snowsight icon (you may also be prompted to log in again): 
+- Snowsight (recommended): for a much improved coding experience (e.g., autocompletion, user dashboard, data visualization), we highly recommend using the Snowsight console for query development. Switching to Snowflake console is just a simple click of the Snowsight icon (you may also be prompted to log in again). In near future, this classic console will be obsolete and replaced by the Snowsight interface: 
 
 ![snowflake-snowsight-worksheet](res/img/snowflake-snowsight-worksheet.PNG)
 
@@ -35,15 +19,25 @@ Once switching over, you will be asked to set Snowsight console as your default 
 
 ![snowflake-snowsight-set-default-console](res/img/snowflake-snowsight-set-default-console.png)
 
+***************************************************************************
+
+# Account Activation and MFA setup
+An acctivation email should be sent to your registering email account with instructions on setting up password and multi-factor authentication (MFA). Snowflake allow any user to self-enroll in MFA, which can be completed through the classic web interface:  
+
+![snowflake-classic-mfa](res/img/snowflake-classic-mfa.PNG)
+
+Or the Snowsight interface: 
+
+![snowflake-snowsight-mfa](res/img/snowflake-snowsight-mfa.png)
+
+```
+[Important Note] It is REQUIRED to enroll in MFA with your snowflake account. 
+Failing to set it up may result in account termination. 
+```
+
+************************************************************************************
+
 We will assume using Snowsight user interface for the remainder of this training manual.  
-
-## Optional - SnowSQL CLI
-Snowflake also provide a command line interface (CLI), [SnowSQL](https://docs.snowflake.com/en/user-guide/snowsql.html), which run on the Snowflake Connector for Python. SnowSQL requires installation of an application on your host machine and running CLI scripts to start, configure and execute queries. However, for easy start, we recommend using the web interface. For more instructions on using SnowSQL, please go to the [Snowflake Documentation - SnowSQL (CLI Client)](https://docs.snowflake.com/en/user-guide/snowsql.html) for more information. 
-
-## Optional - Snowflake Extension for VSC
-If you use [Visual Studio Code (VS code)](https://code.visualstudio.com/) as developer IDE, snowflake also provides an extension for directly executing queries in VS code. Please go to [Snowflake Documentation - Snowflake Extension for Visual Studio Code](https://docs.snowflake.com/en/user-guide/vscode-ext.html) for more implementation details.
-
-*******************************************************************************
 
 # Role-based Access Control
 Snowflake uses roles to manage user access to different application component, data, and worksheets. You can switch role at two different level: a) account level; b) worksheet level. 
@@ -82,3 +76,11 @@ Source data catalogs linked below contains more details on all data views contai
 > [GROUSE Source Data Catalog](https://github.com/gpcnetwork/grouse-cms/wiki/Source-Data-Catalog)
 
 However, you may only have access to a subset of them depending on which sites have agreed to provide data to support your study as summaried in corresponding DROC request. 
+
+************************************************************************************
+
+## Optional - SnowSQL CLI
+Snowflake also provide a command line interface (CLI), [SnowSQL](https://docs.snowflake.com/en/user-guide/snowsql.html), which run on the Snowflake Connector for Python. SnowSQL requires installation of an application on your host machine and running CLI scripts to start, configure and execute queries. However, for easy start, we recommend using the web interface. For more instructions on using SnowSQL, please go to the [Snowflake Documentation - SnowSQL (CLI Client)](https://docs.snowflake.com/en/user-guide/snowsql.html) for more information. 
+
+## Optional - Snowflake Extension for VSC
+If you use [Visual Studio Code (VS code)](https://code.visualstudio.com/) as developer IDE, snowflake also provides an extension for directly executing queries in VS code. Please go to [Snowflake Documentation - Snowflake Extension for Visual Studio Code](https://docs.snowflake.com/en/user-guide/vscode-ext.html) for more implementation details.
