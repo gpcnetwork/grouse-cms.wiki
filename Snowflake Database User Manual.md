@@ -11,11 +11,11 @@ There are two Snowflake web interface available to use:
 
 ![snowflake-classic-worksheet](res/img/snowflake-classic-worksheet.PNG)
 
-- Snowsight (recommended): for a much improved coding experience (e.g., autocompletion, user dashboard, data visualization), we highly recommend using the Snowsight console for query development. Switching to Snowflake console is just a simple click of the Snowsight icon (you may also be prompted to log in again). In near future, this classic console will be obsolete and replaced by the Snowsight interface: 
+- Snowsight (recommended): for a much improved coding experience (e.g., autocompletion, user dashboard, data visualization), we highly recommend using the Snowsight console for query development. Switching to Snowflake console is just a simple click of the Snowsight icon (you may also be prompted to log in again):
 
 ![snowflake-snowsight-worksheet](res/img/snowflake-snowsight-worksheet.PNG)
 
-Once switching over, you will be asked to set Snowsight console as your default user interface (UI). Alternatively, you can also set it up from Snowsight/Profile: 
+Once switching over, you will be asked to set Snowsight console as your default user interface (UI). Alternatively, you can also set it up from Snowsight/Profile. In near future, this classic console will be obsolete and replaced by the Snowsight interface. 
 
 ![snowflake-snowsight-set-default-console](res/img/snowflake-snowsight-set-default-console.png)
 
