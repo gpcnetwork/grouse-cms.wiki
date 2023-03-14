@@ -48,7 +48,7 @@ Secure views of PCORnet CDM derived from **GPC sites' electronic medical records
 |V_DEID_PCORNET_TRIAL|P     |P  |P   |P   |P  |P |P    |P   |P    |P      |P   |P |P    |
 |V_DEID_PRESCRIBING  |C     |C  |C   |C   |C  |C |C    |C   |C    |C      |C   |C |C    |
 |V_DEID_PROCEDURES   |C     |C  |C   |C   |C  |C |C    |C   |C    |C      |C   |C |C    |
-|V_DEID_PRO_CM       |N     |N  |N   |N   |N  |N |N    |N   |N    |N      |N   |N |N    |
+|V_DEID_PRO_CM       |N     |N  |N   |N   |N  |N |N    |P   |N    |N      |N   |N |N    |
 |V_DEID_VITAL        |C     |C  |C   |C   |C  |C |C    |C   |C    |C      |C   |C |C    |
 
 * C: consistently populated

@@ -3,6 +3,7 @@
 * [Snowflake Database User Manual](https://github.com/gpcnetwork/grouse-cms/wiki/Snowflake-Database-User-Manual)
 * [AWS Service Workbench User Manual](https://github.com/gpcnetwork/grouse-cms/wiki/Service-Workbench-User-Manual)
 * [GROUSE Access Request Process](https://github.com/gpcnetwork/grouse-cms/wiki/Access-Request-Process)
+* [GROUSE User Code of Conduct](https://github.com/gpcnetwork/grouse-cms/wiki/GROUSE-User-Code-of-Conduct)
 
 **Technical Documents**
 * [Technical Documents on Data Transformation](https://github.com/gpcnetwork/grouse-cms/wiki/Transform-CMS-RIF-files-into-PCORnet-CDM)

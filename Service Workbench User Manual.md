@@ -196,11 +196,11 @@ To compare and verify study data between the cloud bucket and a workspace sync d
 
 - Researchers should not install any unvetted applications without seeking an approval from the system administrators. Any system vulnerability of high risk caused by such installation will result in account dispension immediately.  
 
--   Researchers should not post any sensitive infrastructural information (e.g. server names, credentials) to external newsgroups, social media, other types of third-party individuals, websites applications, public forums without authority.
+-  Researchers should not post any sensitive infrastructural information (e.g. server names, credentials) to external newsgroups, social media, other types of third-party individuals, websites applications, public forums without authority.
 
--   Always stop instance when not using it for cost optimization. Sagemaker instances have an auto-shutdown capability, but not the other workspace types (i.e., Linux and Windows). An auto-stop features has been developed to stop the workspace is CPU usage is below 5% for 1 hour. 
+-  Always stop instance when not using it for cost optimization. Sagemaker instances have an auto-shutdown capability, but not the other workspace types (i.e., Linux and Windows). An auto-stop features has been developed to stop the workspace is CPU usage is below 5% for 1 hour. 
 
--   Avoid accessing workspace from “Public networks” such as those in airports and coffee shops, because these networks often have little or no security.
+-  Avoid accessing workspace from “Public networks” such as those in airports and coffee shops, because these networks often have little or no security.
 
 ***************************************************
 
