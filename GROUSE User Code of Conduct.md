@@ -1,5 +1,3 @@
-# GROUSE Data User Code of Conduct
-
 As an "Authorized Data User" of the data and tools within GROUSE environment, I will:
 
 - Respect the privacy of research participants at all times.
