@@ -23,11 +23,10 @@ _Access to CMS data in Sage GROUSE that is not covered by the GROUSE protocol is
 ![Subsidy Request Process](https://github.com/gpcnetwork/grouse-cms/files/12499686/GPC.Subsidy.Request.Management.v3.pdf)
 
 ### Step 1: Complete the [GROUSE Subsidy Request Survey](https://showmeportal.missouri.edu/redcap/surveys/?s=CY8HHPD9LANX8AL8)
-Potential reasons for approval include:
-* Advances our understanding and goals of the existing cohorts for the GROUSE IRB (ALS, Weight/Obesity, Breast Cancer, Data Quality)
-* Addresses strategic goal for GPC as articulated in Phase 3 GPC contract (tumor registry integration, veteran's administration and military linkage, notes integration and natural language processing) and subsequent contracts
-* Future grant submission related to 3 cohorts or data quality or, CDM only in a new topic
-* Education of GPC graduate and post-graduates students including residents, fellows and postdocs in clinical and informatics/biostatistics/epidemiology/health policy fields
+
+You are required to upload your aims page, provide a title, identify potential reasons for approval, and describe how this request aligns with the GPC grant. 
+
+Submitters who are not GPC qualified faculty members will be required to provide a name and contact information for the sponsoring faculty member.
 
 ### Step 2: Site PI Approval
 By approving the subsidy request, the site PI agrees to pay the following subsidy amount:
