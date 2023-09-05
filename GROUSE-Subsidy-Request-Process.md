@@ -30,7 +30,7 @@ Submitters who are not GPC qualified faculty members will be required to provide
 ### Step 2: Site PI Approval
 By approving the subsidy request, the site PI agrees to pay the following subsidy amount:
 
-**Ruffed GROUSE CDM access only **
+**Ruffed GROUSE - CDM access only**
 * Compute costs
   * $1500 set-up 1st year; 750 renewal each additional year
   * $500 per year for compute
@@ -40,8 +40,9 @@ By approving the subsidy request, the site PI agrees to pay the following subsid
 * Example for request involving 10 GPC sites
   * 1st year cost: $5500
   * Subsequent years: $1250
+* _Non-subsidized flat rate is $15,000_
  
-**Sage GROUSE CDM + CMS within protocol** 
+**Sage GROUSE - CDM + CMS within protocol** 
 * Compute costs
   * $1500 set-up 1st year; 750 renewal each additional year
   * $500 per year for compute
@@ -52,6 +53,7 @@ By approving the subsidy request, the site PI agrees to pay the following subsid
 * Example for request involving 10 GPC sites
   * 1st year: $6000
   * Subsequent years: $1750
+* _Non-subsidized flat rate is $40,000_
  
 **Sage GROUSE – CMS only**
 * Compute costs
@@ -63,6 +65,9 @@ By approving the subsidy request, the site PI agrees to pay the following subsid
 * Example
   * 1st year: $4000
   * Subsequent years: $1750
+* _Non-subsidized flat rate is $25,000_
+
+For information on non-subsidized pricing, review the [GPC pricing guide](https://gpcnetwork.org/wp-content/uploads/Collaboration/Greater-Plains-Collaborative-Pricing-Latest-Version-04.29.22.pdf).
  
 ### Step 3: GPC Honest Broker Review
 
