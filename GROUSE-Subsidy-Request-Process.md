@@ -72,13 +72,14 @@ The GPC Honest Broker will review the request for completeness and to ensure Sit
 
 GPC has 3 working groups: ALS, Breast Cancer and Weight. If requesting access to CMS data, the GPC working group committee will review whether the research will contribute to the GROUSE cohort goals and objectives.
 
-### Step 5: GPC PI Review
+### Step 5: Site Review
+
+If accessing GPC CDM data, the request is reviewed by each site selected in the request form. The site will review for subsidy approval. If the request is for CMS access only, this step is skipped.
+
+### Step 6: GPC PI Review
 
 The GPC PI will review and approve on behalf of GPC protocol alignment, strategic objectives and subsidy.
 
-### Step 6: Site Review
-
-If accessing GPC CDM data, the request is reviewed by each site selected in the request form. The site will review for subsidy approval. If the request is for CMS access only, this step is skipped.
 
 ### Step 7: Submit a DROC request
 
