@@ -1,10 +1,19 @@
 
-GROUSE Subsidy is available upon approval to researchers wishing to access the GROUSE environment meeting certain criteria. The research must fall within the [GROUSE protocol](https://github.com/gpcnetwork/grouse-cms/blob/main/doc/GROUSE_Keystone_Protocol_202303_clean.pdf). You can access the latest protocol, full application and approval notice on the [GROUSE README page](https://github.com/gpcnetwork/grouse-cms).
+GROUSE Subsidy is available upon approval to researchers wishing to access the GROUSE environment meeting certain criteria. The research must contribute to the goals and objectives as defined in the [GROUSE protocol](https://github.com/gpcnetwork/grouse-cms/blob/main/doc/GROUSE_Keystone_Protocol_202303_clean.pdf). You can access the latest protocol, full application and approval notice on the [GROUSE README page](https://github.com/gpcnetwork/grouse-cms).
+
+### GROUSE Goals and Objectives
+Within the context of GPC and PCORnet, our study focuses on the following overarching goals:
+1. To understand the development, treatment, progression and consequences of ALS, breast cancer, and healthy vs. unhealthy (overweight and obesity) weight.
+2. To evaluate and enhance data quality derived from electronic health records (EHR) and claims, as well as through integration of other 3rd party data resources.
+ Page 5 of 17 Revised: version 2, 2023
+3. To examine care disparities at individual, community and institution level (e.g., comparisons on access to care among Medicare/Medicaid-insured, commercially-insured and uninsured population) and evaluate generalizability of pragmatic interventions.
+4. To evaluate healthcare utilization and the economic impact Evaluate healthcare utilization and the economic impact of multiple acute and chronic conditions and identify “hotspotting” areas to better inform policies for lowering costs and patients’ financial burden.
+5. To serve as a greater national resource to understand the development, treatment, progression, and consequences of acute and chronic disease cared for within the United States healthcare system and in support of quality care for the conditions championed by the Patient Powered Research Networks in PCORnet as well as the other conditions studied by our peer CDRNs.
 
 Subsidy is available for 3 types of access:
 * GPC CDM data (Ruffed GROUSE)
-* GPC CDM + CMS and research falls within the 3 working groups (ALS, Breast Cancer or Obesity) (Sage GROUSE)
-* CMS only and research falls within the 3 working groups (ALS, Breast Cancer or Obesity)(Sage GROUSE)
+* GPC CDM + CMS and research falls within the GROUSE goals and objectives (Sage GROUSE)
+* CMS only and research falls within the GROUSE goals and objectives(Sage GROUSE)
 
 _Access to CMS data in Sage GROUSE that is not covered by the GROUSE protocol is not eligible for this subsidy._
 
@@ -61,7 +70,7 @@ The GPC Honest Broker will review the request for completeness and to ensure Sit
 
 ### Step 4: GPC Working Group Review
 
-If requesting access to CMS data, you will present to the GPC working group chair for approval.
+GPC has 3 working groups: ALS, Breast Cancer and Weight. If requesting access to CMS data, the GPC working group committee will review whether the research will contribute to the GROUSE cohort goals and objectives.
 
 ### Step 5: GPC PI Review
 
