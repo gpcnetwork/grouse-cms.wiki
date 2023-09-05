@@ -1,4 +1,4 @@
-# Draft Version
+
 GROUSE Subsidy is available upon approval to researchers wishing to access the GROUSE environment meeting certain criteria. The research must fall within the [GROUSE protocol](https://github.com/gpcnetwork/grouse-cms/blob/main/doc/GROUSE_Keystone_Protocol_202303_clean.pdf). You can access the latest protocol, full application and approval notice on the [GROUSE README page](https://github.com/gpcnetwork/grouse-cms).
 
 Subsidy is available for 3 types of access:
@@ -55,12 +55,22 @@ By approving the subsidy request, the site PI agrees to pay the following subsid
   * 1st year: $4000
   * Subsequent years: $3250
  
-### Step 3: Honest Broker Review
+### Step 3: GPC Honest Broker Review
+
+The GPC Honest Broker will review the request for completeness and to ensure Site PI and qualified faculty (if applicable) approval is in place.
 
 ### Step 4: GPC Working Group Review
 
+If requesting access to CMS data, you will present to the GPC working group chair for approval.
+
 ### Step 5: GPC PI Review
+
+The GPC PI will review and approve on behalf of GPC protocol alignment, strategic objectives and subsidy.
 
 ### Step 6: Site Review
 
+If accessing GPC CDM data, the request is reviewed by each site selected in the request form. The site will review for subsidy approval. If the request is for CMS access only, this step is skipped.
+
 ### Step 7: Submit a DROC request
+
+Upon approval, submit a [DROC request](https://showmeportal.missouri.edu/redcap/surveys/?s=TMME39DF9DC773YM). In your request, upload a copy of your subsidy approval. 
