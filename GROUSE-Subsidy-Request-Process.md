@@ -31,39 +31,39 @@ By approving the subsidy request, the site PI agrees to pay the following subsid
 
 **Ruffed GROUSE - CDM access only**
 * Compute costs
-  * $1500 set-up 1st year; 750 renewal each additional year
-  * $500 per year for compute
+  * $1000 set-up 1st year; 500 renewal each additional year
+  * $500 for compute (initial credits with AWS and Snowflake; If extensive computation is conducted may require additional funds)
 * Administrative costs
   * $1500 GPC Central/Honest Broker
   * $200 per site
 * Example for request involving 10 GPC sites
-  * 1st year cost: $5500
-  * Subsequent years: $1250
+  * 1st year cost: $5000
+  * Subsequent years: $500 plus added compute costs if needed
 * _Non-subsidized flat rate is $15,000_
  
 **Sage GROUSE - CDM + CMS within protocol** 
 * Compute costs
-  * $1500 set-up 1st year; 750 renewal each additional year
-  * $500 per year for compute
+  * $1000 set-up 1st year; 500 renewal each additional year
+  * $500  for compute (initial credits with AWS and Snowflake; If extensive computation is conducted may require additional funds)
   * $500 claims setup
 * Administrative costs
   * $1500 GPC Central/Honest Broker
   * $200 per site
 * Example for request involving 10 GPC sites
-  * 1st year: $6000
-  * Subsequent years: $1750
+  * 1st year: $5500
+  * Subsequent years: $500 plus added compute costs if needed
 * _Non-subsidized flat rate is $40,000_
  
 **Sage GROUSE – CMS only**
 * Compute costs
-  * $1500 set-up 1st year; 750 renewal each additional year
-  * $500 per year for compute
+  * $1000 set-up 1st year; 500 renewal each additional year
+  * $500 for compute. (initial credits with AWS and Snowflake; If extensive computation is conducted may require additional funds)
   * $500 claims setup
 * Administrative costs
-  * $1500 GPC Central/Honest Broker
+  * $500 GPC Central/Honest Broker
 * Example
-  * 1st year: $4000
-  * Subsequent years: $1750
+  * 1st year: $2500
+  * Subsequent years: $500 plus added compute costs if needed
 * _Non-subsidized flat rate is $25,000_
 
 For information on non-subsidized pricing, review the [GPC pricing guide](https://gpcnetwork.org/wp-content/uploads/Collaboration/Greater-Plains-Collaborative-Pricing-Latest-Version-04.29.22.pdf).
