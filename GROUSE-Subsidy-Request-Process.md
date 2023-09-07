@@ -39,7 +39,7 @@ By approving the subsidy request, the site PI agrees to pay the following subsid
 * Example for request involving 10 GPC sites
   * 1st year cost: $5000
   * Subsequent years: $500 plus added compute costs if needed
-* _Non-subsidized flat rate is $15,000_
+* _Non-subsidized flat rate is $15,000 plus infrastructure cost recovery percentage based on total grant award per year for the years GROUSE is used._
  
 **Sage GROUSE - CDM + CMS within protocol** 
 * Compute costs
@@ -52,7 +52,7 @@ By approving the subsidy request, the site PI agrees to pay the following subsid
 * Example for request involving 10 GPC sites
   * 1st year: $5500
   * Subsequent years: $500 plus added compute costs if needed
-* _Non-subsidized flat rate is $40,000_
+* _Non-subsidized flat rate is $40,000 plus infrastructure cost recovery percentage based on total grant award per year for the years GROUSE is used._
  
 **Sage GROUSE – CMS only**
 * Compute costs
@@ -64,7 +64,7 @@ By approving the subsidy request, the site PI agrees to pay the following subsid
 * Example
   * 1st year: $2500
   * Subsequent years: $500 plus added compute costs if needed
-* _Non-subsidized flat rate is $25,000_
+* _Non-subsidized flat rate is $25,000 plus infrastructure cost recovery percentage based on total grant award per year for the years GROUSE is used._
 
 For information on non-subsidized pricing, review the [GPC pricing guide](https://gpcnetwork.org/wp-content/uploads/Collaboration/Greater-Plains-Collaborative-Pricing-Latest-Version-04.29.22.pdf).
  
