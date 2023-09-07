@@ -8,8 +8,7 @@ Within the context of GPC and PCORnet, our study focuses on the following overar
 1. To understand the development, treatment, progression and consequences of ALS, breast cancer, and healthy vs. unhealthy (overweight and obesity) weight.
 2. To evaluate and enhance data quality derived from electronic health records (EHR) and claims, as well as through integration of other 3rd party data resources.
 3. To examine care disparities at individual, community and institution level (e.g., comparisons on access to care among Medicare/Medicaid-insured, commercially-insured and uninsured population) and evaluate generalizability of pragmatic interventions in ALS, breast cancer and healthy vs. unhealthy (overweight and obesity) weight.
-4. To evaluate healthcare utilization and the economic impact Evaluate healthcare utilization and the economic impact of multiple acute and chronic conditions and identify “hotspotting” areas to better inform policies for lowering costs and patients’ financial burden.
-5. To serve as a greater national resource to understand the development, treatment, progression, and consequences of acute and chronic disease cared for within the United States healthcare system and in support of quality care for the conditions championed by the Patient Powered Research Networks in PCORnet as well as the other conditions studied by our peer CDRNs.
+4. To evaluate healthcare utilization and the economic impact Evaluate healthcare utilization and the economic impact of multiple acute and chronic conditions and identify “hotspotting” areas to better inform policies for lowering costs and patients’ financial burden in ALS, breast cancer and healthy vs. unhealthy (overweight and obesity) weight.
 
 Subsidy is available for 3 types of access:
 * GPC CDM data (Ruffed GROUSE)
