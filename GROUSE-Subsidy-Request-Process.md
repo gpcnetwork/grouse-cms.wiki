@@ -29,7 +29,7 @@ Submitters who are not GPC qualified faculty members will be required to provide
 ### Step 2: Site PI Approval
 By approving the subsidy request, the site PI agrees to pay the following subsidy amount:
 
-**Ruffed GROUSE - CDM access only**
+**Ruffed GROUSE - GPC sites' CDM access only**
 * Compute costs
   * $1000 set-up 1st year; 500 renewal each additional year
   * $500 for compute (initial credits with AWS and Snowflake; If extensive computation is conducted may require additional funds)
