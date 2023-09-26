@@ -1,5 +1,6 @@
 **User Manuals**
 * [GROUSE Access Request Process](https://github.com/gpcnetwork/grouse-cms/wiki/Access-Request-Process)
+* [GROUSE Subsidy Request Process](https://github.com/gpcnetwork/grouse-cms/wiki/GROUSE-Subsidy-Request-Process)
 * [Snowflake Database User Manual](https://github.com/gpcnetwork/grouse-cms/wiki/Snowflake-Database-User-Manual)
 * [AWS Service Workbench User Manual](https://github.com/gpcnetwork/grouse-cms/wiki/Service-Workbench-User-Manual)
 * [GROUSE User Code of Conduct](https://github.com/gpcnetwork/grouse-cms/wiki/GROUSE-User-Code-of-Conduct)
