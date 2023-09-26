@@ -3,7 +3,7 @@ GROUSE Subsidy is available upon approval to researchers wishing to access the G
 
 Learn more about [GROUSE](https://gpcnetwork.org/data/grouse/) and the [GROUSE cohorts](https://gpcnetwork.org/data/grouse/grouse-cohorts/).
 
-[GROUSE Subsidy Request Form](https://showmeportal.missouri.edu/redcap/surveys/?s=JJMJWPWTAFCWJX7K)
+Access the [GROUSE Subsidy Request Form](https://showmeportal.missouri.edu/redcap/surveys/?s=JJMJWPWTAFCWJX7K).
 
 ### GROUSE Goals and Objectives
 Within the context of GPC and PCORnet, our study focuses on the following overarching goals:
@@ -27,6 +27,8 @@ _Access to CMS data in Sage GROUSE that is not covered by the GROUSE protocol is
 You are required to upload your aims page, provide a title, identify potential reasons for approval, and describe how this request aligns with the GPC grant. 
 
 Submitters who are not GPC qualified faculty members will be required to provide a name and contact information for the sponsoring faculty member.
+
+[Access the request form](https://showmeportal.missouri.edu/redcap/surveys/?s=JJMJWPWTAFCWJX7K)
 
 ### Step 2: Site PI Approval
 By approving the subsidy request, the site PI agrees to pay the following subsidy amount:
