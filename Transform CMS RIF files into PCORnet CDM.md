@@ -16,13 +16,13 @@ To improve interoperatability, we have implemented a process of transforming sou
 - [ERD - c2p transform - enrollment](res/img/c2p_enrollment.png)
 - [ERD - c2p transform - demographic](res/img/c2p_demographic.png)
 - [ERD - c2p transform - death](res/img/c2p_death.png)
-- [ERD - c2p transform - lds_address_history](res/img/c2p_address_history.png)
+- [ERD - c2p transform - address_history](res/img/c2p_address_history.png)
 - [ERD - c2p transform - encounter](res/img/)
 - [ERD - c2p transform - diagnosis](res/img/)
 - [ERD - c2p transform - procedures](res/img/)
 - [ERD - c2p transform - dispensing](res/img/)
+- [ERD - c2p transform - address_geocode](res/img/)
 - [ERD - c2p transform - obs_comm](res/img/)
-- [ERD - c2o transform - payer_plan_period](res/img/)
 - [ERD - c2o transform - cost](res/img/)
 
 G: Run parts of the `c2p/transform_step.py` on the configured developer environment. You may want to start with running the transformation step by step to identify and fix any bugs should there be any. The script consist of three parts: 
