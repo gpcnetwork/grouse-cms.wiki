@@ -3,13 +3,14 @@ GROUSE Subsidy is available upon approval to researchers wishing to access the G
 
 Learn more about [GROUSE](https://gpcnetwork.org/data/grouse/) and the [GROUSE cohorts](https://gpcnetwork.org/data/grouse/grouse-cohorts/).
 
+Access the [GROUSE Subsidy Request Form](https://showmeportal.missouri.edu/redcap/surveys/?s=JJMJWPWTAFCWJX7K).
+
 ### GROUSE Goals and Objectives
 Within the context of GPC and PCORnet, our study focuses on the following overarching goals:
 1. To understand the development, treatment, progression and consequences of ALS, breast cancer, and healthy vs. unhealthy (overweight and obesity) weight.
 2. To evaluate and enhance data quality derived from electronic health records (EHR) and claims, as well as through integration of other 3rd party data resources.
 3. To examine care disparities at individual, community and institution level (e.g., comparisons on access to care among Medicare/Medicaid-insured, commercially-insured and uninsured population) and evaluate generalizability of pragmatic interventions in ALS, breast cancer and healthy vs. unhealthy (overweight and obesity) weight.
-4. To evaluate healthcare utilization and the economic impact Evaluate healthcare utilization and the economic impact of multiple acute and chronic conditions and identify “hotspotting” areas to better inform policies for lowering costs and patients’ financial burden.
-5. To serve as a greater national resource to understand the development, treatment, progression, and consequences of acute and chronic disease cared for within the United States healthcare system and in support of quality care for the conditions championed by the Patient Powered Research Networks in PCORnet as well as the other conditions studied by our peer CDRNs.
+4. To evaluate healthcare utilization and the economic impact Evaluate healthcare utilization and the economic impact of multiple acute and chronic conditions and identify “hotspotting” areas to better inform policies for lowering costs and patients’ financial burden in ALS, breast cancer and healthy vs. unhealthy (overweight and obesity) weight.
 
 Subsidy is available for 3 types of access:
 * GPC CDM data (Ruffed GROUSE)
@@ -21,51 +22,53 @@ _Access to CMS data in Sage GROUSE that is not covered by the GROUSE protocol is
 ### GROUSE Subsidy Request Process
 ![Subsidy Request Process](https://github.com/gpcnetwork/grouse-cms/files/12528380/GPC.Subsidy.Request.Management.v3.1.pdf)
 
-### Step 1: Complete the [GROUSE Subsidy Request Survey](https://showmeportal.missouri.edu/redcap/surveys/?s=CY8HHPD9LANX8AL8)
+### Step 1: Complete the [GROUSE Subsidy Request Survey](https://showmeportal.missouri.edu/redcap/surveys/?s=JJMJWPWTAFCWJX7K)
 
 You are required to upload your aims page, provide a title, identify potential reasons for approval, and describe how this request aligns with the GPC grant. 
 
 Submitters who are not GPC qualified faculty members will be required to provide a name and contact information for the sponsoring faculty member.
 
+[Access the request form](https://showmeportal.missouri.edu/redcap/surveys/?s=JJMJWPWTAFCWJX7K)
+
 ### Step 2: Site PI Approval
 By approving the subsidy request, the site PI agrees to pay the following subsidy amount:
 
-**Ruffed GROUSE - CDM access only**
+**Ruffed GROUSE - GPC sites' CDM access only**
 * Compute costs
-  * $1500 set-up 1st year; 750 renewal each additional year
-  * $500 per year for compute
+  * $1000 set-up 1st year; 500 renewal each additional year
+  * $500 for compute (initial credits with AWS and Snowflake; If extensive computation is conducted may require additional funds)
 * Administrative costs
   * $1500 GPC Central/Honest Broker
   * $200 per site
 * Example for request involving 10 GPC sites
-  * 1st year cost: $5500
-  * Subsequent years: $1250
-* _Non-subsidized flat rate is $15,000_
+  * 1st year cost: $5000
+  * Subsequent years: $500 plus added compute costs if needed
+* _Non-subsidized flat rate is $15,000 plus infrastructure cost recovery percentage based on total grant award per year for the years GROUSE is used._
  
 **Sage GROUSE - CDM + CMS within protocol** 
 * Compute costs
-  * $1500 set-up 1st year; 750 renewal each additional year
-  * $500 per year for compute
+  * $1000 set-up 1st year; 500 renewal each additional year
+  * $500  for compute (initial credits with AWS and Snowflake; If extensive computation is conducted may require additional funds)
   * $500 claims setup
 * Administrative costs
   * $1500 GPC Central/Honest Broker
   * $200 per site
 * Example for request involving 10 GPC sites
-  * 1st year: $6000
-  * Subsequent years: $1750
-* _Non-subsidized flat rate is $40,000_
+  * 1st year: $5500
+  * Subsequent years: $500 plus added compute costs if needed
+* _Non-subsidized flat rate is $40,000 plus infrastructure cost recovery percentage based on total grant award per year for the years GROUSE is used._
  
 **Sage GROUSE – CMS only**
 * Compute costs
-  * $1500 set-up 1st year; 750 renewal each additional year
-  * $500 per year for compute
+  * $1000 set-up 1st year; 500 renewal each additional year
+  * $500 for compute. (initial credits with AWS and Snowflake; If extensive computation is conducted may require additional funds)
   * $500 claims setup
 * Administrative costs
-  * $1500 GPC Central/Honest Broker
+  * $500 GPC Central/Honest Broker
 * Example
-  * 1st year: $4000
-  * Subsequent years: $1750
-* _Non-subsidized flat rate is $25,000_
+  * 1st year: $2500
+  * Subsequent years: $500 plus added compute costs if needed
+* _Non-subsidized flat rate is $25,000 plus infrastructure cost recovery percentage based on total grant award per year for the years GROUSE is used._
 
 For information on non-subsidized pricing, review the [GPC pricing guide](https://gpcnetwork.org/wp-content/uploads/Collaboration/Greater-Plains-Collaborative-Pricing-Latest-Version-04.29.22.pdf).
  
