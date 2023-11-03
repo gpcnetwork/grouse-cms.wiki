@@ -31,7 +31,7 @@ We design three primary roles following the key separation factor of "accessibil
 ## User Manuals
 We have put together a set of reference and training material organized into the following wiki pages:  
 - [Snowflake Database User Manual](https://github.com/gpcnetwork/grouse-cms/wiki/Snowflake-Database-User-Manual)
-- [AWS Service Workbench User Manual](https://github.com/gpcnetwork/grouse-cms/wiki/AWS-Service-Workbench-User-Manual)
+- [AWS Service Workbench User Manual](https://github.com/gpcnetwork/grouse-cms/wiki/Service-Workbench-User-Manual)
 - [GROUSE Access Request Process](https://github.com/gpcnetwork/grouse-cms/wiki/Access-Request-Process)
 
 ## Technical Documents
