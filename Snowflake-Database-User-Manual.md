@@ -30,10 +30,13 @@ Or the Snowsight interface:
 
 ![snowflake-snowsight-mfa](res/img/snowflake-snowsight-mfa.png)
 
-```
-[Important Note] It is REQUIRED to enroll in MFA with your snowflake account. 
-Failing to set it up may result in account termination. 
-```
+<table>
+<th text-align: left>!!!Important Note!!!</tr>
+<tr><td> 
+It is REQUIRED to enroll in MFA with your snowflake account. Failing to set it up may result in account termination.
+</td></tr>
+</table>
+
 
 ************************************************************************************
 

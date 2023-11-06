@@ -40,7 +40,7 @@ We will continue to publish technical documents to demystify the data provenance
 - [Technical Documents on Data Linkage and Deidentification](https://github.com/gpcnetwork/grouse-cms/wiki/Linkage-and-Deidentification)
 
 ## Frequent Q&A
-- [Source Data Catalog](https://github.com/gpcnetwork/grouse-cms/wiki/Source-Data-Catalog): -You may only be given access to a subset of the listed data schemas approved (DROC) for the use of the study following "minimally necessary dataset" principle-
+- [Source Data Catalog](https://github.com/gpcnetwork/grouse-cms/wiki/Source-Data-Catalog): You may only be given access to a subset of the listed data schemas approved (DROC) for the use of the study following "minimally necessary dataset" principle
 - [Other Frequent Q&A](https://github.com/gpcnetwork/grouse-cms/wiki/Frequent-Q&A)
 
 
