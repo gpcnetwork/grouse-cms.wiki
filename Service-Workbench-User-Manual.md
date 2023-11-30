@@ -220,7 +220,7 @@ To configure the ODBC driver in a Windows environment, follow the next steps des
 1.  Data Source: snowflake_cdm
 2.  User: [your snowflake username]
 3.  Password: [your snowflake password]
-4.  Server:[snowflake_account_name].us-east-2.aws.snowflakecomputing.com
+4.  Server:[snowflake_account_locator].us-east-2.aws.snowflakecomputing.com
 5.  Database: e.g., NEXTGEN_MUIRB######, DEIDENTIFIED_PCORNET_CDM
 6.  Schema: e.g., CDM_2022_MAY
 7.  Warehouse: e.g., NEXTGEN_WH, ANALYTICS_WH
@@ -245,18 +245,22 @@ Alternatively, **as security best practice, you never want to have any of your c
 
 ```
 # add snowflake log-in credentials as environment variables
-Sys.setenv(ODBC_DSN_NAME = 'XXXXX',
-           SNOWFLAKE_USER = 'XXXXXXX',
-           SNOWFLAKE_PWD = 'XXXXXXX')
+Sys.setenv(
+    ODBC_DSN_NAME = 'XXXXX',
+    SNOWFLAKE_USER = 'XXXXXXX',
+    SNOWFLAKE_PWD = 'XXXXXXX'
+)
 ```
 After saving the file, restart R (`.rs.restartR()`), and run `Sys.getenv()` to make sure that the environment variables are successfully loaded. You can then make the database connection call by implicitly calling for the credentials saved in the environment:
 
 ```
 # make database connection
-myconn <- DBI::dbConnect(drv = odbc::odbc(),
-                         dsn = Sys.getenv("ODBC_DSN_NAME"),
-                         uid = Sys.getenv("SNOWFLAKE_USER"),
-                         pwd = Sys.getenv("SNOWFLAKE_PWD"))
+myconn <- DBI::dbConnect(
+    drv = odbc::odbc(),
+    dsn = Sys.getenv("ODBC_DSN_NAME"),
+    uid = Sys.getenv("SNOWFLAKE_USER"),
+    pwd = Sys.getenv("SNOWFLAKE_PWD")
+)
 ```
 
 ### Export data from Snowflake into R
@@ -268,8 +272,10 @@ The followings are a few sample codes to query permitted snowflake tables/views 
 The classic method for loading data from SQL database is to directly send SQL queries over to the database engine, run the queries and return the result back as a data.frame.
 
 ```
-dat1a<-dbGetQuery(myconn, 
-                 "select * from ALS.ALS_PT_TABLE")
+dat1a<-dbGetQuery(
+    myconn, 
+    "select * from ALS.ALS_PT_TABLE"
+)
 ```
 
 #### Load data in using R function interfacing with SQL
