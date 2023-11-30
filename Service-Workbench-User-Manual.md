@@ -235,10 +235,12 @@ Note: once your snowflake has been activated, the `[snowflake_account_name]` can
 You will need to install the [DBI](https://cran.r-project.org/web/packages/DBI/index.html) and [odbc](https://cran.r-project.org/web/packages/odbc/index.html) packages before making the database. After ODBC connector is properly configured, you can simply run the following R command to establish the Snowflake database connection: 
 
 ```
-myconn <- DBI::dbConnect(drv = odbc::odbc(),
-                         dsn = <your dsn name>,
-                         uid = <your snowflake username>,
-                         pwd = <your snowflake password>)
+myconn <- DBI::dbConnect(
+    drv = odbc::odbc(),
+    dsn = <your dsn name>,
+    uid = <your snowflake username>,
+    pwd = <your snowflake password>
+)
 ```
 
 Alternatively, **as security best practice, you never want to have any of your credentials inline your codes**. To save your credentials as environment variable in R, navigate to `C:\Program Files\R\R-4.1.2\etc`, open file `Rprofile.site` in any text editor or in R and add your credential information with proper comments such as:
