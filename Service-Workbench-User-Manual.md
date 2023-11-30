@@ -217,7 +217,7 @@ An ODBC driver have been pre-installed in your windows system. Click “start”
 To configure the ODBC driver in a Windows environment, follow the next steps described in [this post](https://docs.snowflake.com/en/user-guide/odbc-windows.html#step-2-configure-the-odbc-driver) to create the ODBC DSN and test if the ODBC DSN is working fine with the following parameters:
 
 ```
-1.  Data Source: snowflake_cdm
+1.  Data Source: [arbitrary DSN name] (e.g., snowflake_cdm)
 2.  User: [your snowflake username]
 3.  Password: [your snowflake password]
 4.  Server:[snowflake_account_locator].us-east-2.aws.snowflakecomputing.com
@@ -248,9 +248,9 @@ Alternatively, **as security best practice, you never want to have any of your c
 ```
 # add snowflake log-in credentials as environment variables
 Sys.setenv(
-    ODBC_DSN_NAME = 'XXXXX',
-    SNOWFLAKE_USER = 'XXXXXXX',
-    SNOWFLAKE_PWD = 'XXXXXXX'
+    ODBC_DSN_NAME = '<the data source name given in to the ODBC driver>',
+    SNOWFLAKE_USER = '<your snowflake user name>',
+    SNOWFLAKE_PWD = '<your snowflake password>'
 )
 ```
 After saving the file, restart R (`.rs.restartR()`), and run `Sys.getenv()` to make sure that the environment variables are successfully loaded. You can then make the database connection call by implicitly calling for the credentials saved in the environment:
