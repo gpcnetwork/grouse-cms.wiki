@@ -159,7 +159,7 @@ Note that the `[path-to-ssh-key]` is by default at `/home/mobaxterm/.ssh/(keynam
 
 ************************************************
 
-### Whitelist IP Addresses
+### Allowlist IP Addresses
 If you want to work on the same workspace but from different location (thus different IP address), you will need to whitelist your new IP address using the `Edit CIDRs` option. To minimize risk, we highly recommend you to always clear up old IP addresses and add current one below launching any workspace. 
 
 ![add-ip](res/img/add-ip.png)
@@ -208,12 +208,12 @@ To compare and verify study data between the cloud bucket and a workspace sync d
 It will be as simple as running R/Rtusio on your own Windows by double clicking the application logo on your virtual machine desktop. 
 
 ## Set up ODBC Connector on Windows Workspace
-## Step 1: Validate ODBC Driver Installation
+### Step 1: Validate ODBC Driver Installation
 An ODBC driver have been pre-installed in your windows system. Click “start” button and type “ODBC”, you should be able to see two "ODBC Data Share Administrator" applications as shown below. Please make sure to select the **"64-bit" version** (the 32-bit version doesn't support snowflake driver). 
 
 ![odbc-app](res/img/odbc-app.png)
 
-## Step 2: Configure ODBC Driver
+### Step 2: Configure ODBC Driver
 To configure the ODBC driver in a Windows environment, follow the next steps described in [this post](https://docs.snowflake.com/en/user-guide/odbc-windows.html#step-2-configure-the-odbc-driver) to create the ODBC DSN and test if the ODBC DSN is working fine with the following parameters:
 
 ```
@@ -231,7 +231,7 @@ Note: once your snowflake has been activated, the `[snowflake_account_name]` can
 
 `Database` and `Schema` are optional. You may have visibility to all other databases and schema once the connection is established. However, you may not be able to query all databases depending on your role privilege on the Snowflake side.
 
-## Step 3: Connect to Snowflake with ODBC driver
+### Step 3: Connect to Snowflake with ODBC driver
 You will need to install the [DBI](https://cran.r-project.org/web/packages/DBI/index.html) and [odbc](https://cran.r-project.org/web/packages/odbc/index.html) packages before making the database. After ODBC connector is properly configured, you can simply run the following R command to establish the Snowflake database connection: 
 
 ```
@@ -259,12 +259,12 @@ myconn <- DBI::dbConnect(drv = odbc::odbc(),
                          pwd = Sys.getenv("SNOWFLAKE_PWD"))
 ```
 
-## Export data from Snowflake into R
+### Export data from Snowflake into R
 The followings are a few sample codes to query permitted snowflake tables/views into R, which requires the following two additional R packages: 
 - [tidyverse](https://cran.r-project.org/web/packages/tidyverse/index.html): for %>% operator
 - [dbplyr](https://cran.r-project.org/web/packages/dbplyr/index.html): for database interfacing
 
-### Load data in using R function by embedding SQL codes
+#### Load data in using R function by embedding SQL codes
 The classic method for loading data from SQL database is to directly send SQL queries over to the database engine, run the queries and return the result back as a data.frame.
 
 ```
@@ -272,7 +272,7 @@ dat1a<-dbGetQuery(myconn,
                  "select * from ALS.ALS_PT_TABLE")
 ```
 
-### Load data in using R function interfacing with SQL
+#### Load data in using R function interfacing with SQL
 There are existing R packages with wrapper function that can interface with SQL. In other words, instead of writing out the SQL codes, you can just call the R function to perform some simple SQL operations, such as read a single table into R and write a single table over to SQL database. 
 
 ```
@@ -287,13 +287,24 @@ dat1c<-tbl(myconn,sql("select * from ALS.ALS_PT_TABLE")) %>%
   collect() # the collect statement to materialize the result
 ```
 
-# Load data in using SQL chunk supported by Rmd
+#### Load data in using SQL chunk supported by Rmd
 R markdown further simplified the above codes for embedding SQL queries by including "SQL code chunks". SQL code chunk is implemented with the chunk header of parameters `sql, connection, output.var`. 
 
-```
 ```{sql, connection=myconn, output.var="dat1d"}
 select * from ALS.ALS_PT_TABLE
 ```
+
+## Integrate Git with Rstudio
+1. Double click the "Install Github Desktop" icon to install the pre-loaded github desktop, which automatically install the most updated version of git
+2. Open R-studio 
+3. Select Tools > Global Options > Git/SVN
+4. Check "Enable version control interface for Rstudio project
+5. In order to "Browse" to the git executable location, you may enter the following path to the prompted file explorer and select the `git.exe`
+```
+C:\Users\Administrator\AppData\Local\GitHubDesktop\app-3.3.5\resources\app\git\cmd\
+```
+6. Restart R and Open a "Terminal"
+7. Type `git --version` to confirm that git is successfully integrated
 
 ***************************************************************
 
