@@ -221,10 +221,10 @@ To configure the ODBC driver in a Windows environment, follow the next steps des
 2.  User: [your snowflake username]
 3.  Password: [your snowflake password]
 4.  Server:[snowflake_account_locator].us-east-2.aws.snowflakecomputing.com
-5.  Database: e.g., NEXTGEN_MUIRB######, DEIDENTIFIED_PCORNET_CDM
-6.  Schema: e.g., CDM_2022_MAY
-7.  Warehouse: e.g., NEXTGEN_WH, ANALYTICS_WH
-8.  Role: e.g.,NEXTGEN_MUIRB######, ANALYTICS
+5.  Database: [snowflake database where you want to download data from]
+6.  Schema: (optional) [snowflake schema where you want to download data from]
+7.  Warehouse: [snowflake warehouse for downloading data]
+8.  Role: [your designated snowflake role]
 9.  Tracing: 6
 ```
 Note: once your snowflake has been activated, the `[snowflake_account_name]` can be found from the url link to snowflake log-in page.  
