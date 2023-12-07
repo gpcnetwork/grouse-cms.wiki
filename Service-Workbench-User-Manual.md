@@ -220,14 +220,14 @@ To configure the ODBC driver in a Windows environment, follow the next steps des
 1.  Data Source: [arbitrary DSN name] (e.g., snowflake_cdm)
 2.  User: [your snowflake username]
 3.  Password: [your snowflake password]
-4.  Server:[snowflake_account_locator].us-east-2.aws.snowflakecomputing.com
-5.  Database: [snowflake database where you want to download data from]
+4.  Server:[snowflake_account_locator].us-east-2.aws.snowflakecomputing.com (snowflake_account_locator can be found from your snowflake account)
+5.  Database: [snowflake database where you want to download data from] (e.g., GROUSE_DEID_ANALYTICS_DB_DROC#)
 6.  Schema: (optional) [snowflake schema where you want to download data from]
-7.  Warehouse: [snowflake warehouse for downloading data]
-8.  Role: [your designated snowflake role]
-9.  Tracing: 6
+7.  Warehouse: [snowflake warehouse for downloading data] (e.g., GROUSE_WH)
+8.  Role: [your designated snowflake role] (e.g., GROUSE_ROLE_C_ANALYTICS_DROC#)
+9.  Tracing: 6 [any number between 1-6, 6 retains the most details in logging]
 ```
-Note: once your snowflake has been activated, the `[snowflake_account_name]` can be found from the url link to snowflake log-in page.  
+Note: once your snowflake has been activated, the `[snowflake_account_name]` can be found from the url link to snowflake log-in page. These key parameters can also be found from the "ODBC_Connector_Snowflake.md" file.   
 
 `Database` and `Schema` are optional. You may have visibility to all other databases and schema once the connection is established. However, you may not be able to query all databases depending on your role privilege on the Snowflake side.
 
@@ -237,7 +237,7 @@ You will need to install the [DBI](https://cran.r-project.org/web/packages/DBI/i
 ```
 myconn <- DBI::dbConnect(
     drv = odbc::odbc(),
-    dsn = <your dsn name>,
+    dsn = <your DSN name>,
     uid = <your snowflake username>,
     pwd = <your snowflake password>
 )
