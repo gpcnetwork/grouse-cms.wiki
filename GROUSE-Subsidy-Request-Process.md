@@ -20,7 +20,7 @@ Subsidy is available for 3 types of access:
 _Access to CMS data in Sage GROUSE that is not covered by the GROUSE protocol is not eligible for this subsidy._
 
 ### GROUSE Subsidy Request Process
-![Subsidy Request Process](https://github.com/gpcnetwork/grouse-cms/files/12528380/GPC.Subsidy.Request.Management.v3.1.pdf)
+![GPC Subsidy Request Management v3 1](https://github.com/gpcnetwork/grouse-cms/assets/84152147/7811dd4f-a4ee-4e5a-9e0b-bcaae342989a)
 
 ### Step 1: Complete the [GROUSE Subsidy Request Survey](https://showmeportal.missouri.edu/redcap/surveys/?s=JJMJWPWTAFCWJX7K)
 
