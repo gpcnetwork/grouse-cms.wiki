@@ -13,9 +13,9 @@ Within the context of GPC and PCORnet, our study focuses on the following overar
 4. To evaluate healthcare utilization and the economic impact Evaluate healthcare utilization and the economic impact of multiple acute and chronic conditions and identify “hotspotting” areas to better inform policies for lowering costs and patients’ financial burden in ALS, breast cancer and healthy vs. unhealthy (overweight and obesity) weight.
 
 Subsidy is available for 3 types of access:
-* GPC CDM data (Ruffed GROUSE)
-* GPC CDM + CMS and research falls within the GROUSE goals and objectives (Sage GROUSE)
-* CMS only and research falls within the GROUSE goals and objectives(Sage GROUSE)
+* GPC CDM data - research is not required to include ALS, breast cancer or weight (Ruffed GROUSE)
+* GPC CDM + CMS - research falls within the GROUSE goals and objectives of research in the areas of ALS, breast cancer or weight (Sage GROUSE)
+* CMS only - research falls within the GROUSE goals and objectives of research in the areas of ALS, breast cancer or weight(Sage GROUSE)
 
 _Access to CMS data in Sage GROUSE that is not covered by the GROUSE protocol is not eligible for this subsidy._
 
@@ -33,7 +33,7 @@ Submitters who are not GPC qualified faculty members will be required to provide
 ### Step 2: Site PI Approval
 By approving the subsidy request, the site PI agrees to pay the following subsidy amount:
 
-**Ruffed GROUSE - GPC sites' CDM access only**
+**Ruffed GROUSE - GPC site CDM access only**
 * Compute costs
   * $1000 set-up 1st year; 500 renewal each additional year
   * $500 for compute (initial credits with AWS and Snowflake; If extensive computation is conducted may require additional funds)
@@ -71,6 +71,15 @@ By approving the subsidy request, the site PI agrees to pay the following subsid
 * _Non-subsidized flat rate is $25,000 plus infrastructure cost recovery percentage based on total grant award per year for the years GROUSE is used._
 
 For information on non-subsidized pricing, review the [GPC pricing guide](https://gpcnetwork.org/wp-content/uploads/Collaboration/Greater-Plains-Collaborative-Pricing-Latest-Version-04.29.22.pdf).
+
+**Site PI will review that the following subsidy eligibility requirements are met.**
+* Query can be fulfilled with no new CDM data elements
+* Intention is toward grant development, a student dissertation, or academic project
+* Requester has to be a junior investigator, e.g., no RO1 grant
+* Researchers that are requesting data as part of funded research, such as grants and contracts, will not be eligible for this support
+* Design has been vetted by the investigator/trainee's local GPC team
+* Query is developed and tested prior to distribution Specific aims and approach are supplied with the request
+* IRB approval or HSRD is supplied with the request Query SAS code is supplied with the request
  
 ### Step 3: GPC Honest Broker Review
 
