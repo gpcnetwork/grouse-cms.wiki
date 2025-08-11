@@ -13,11 +13,11 @@ Within the context of GPC and PCORnet, our study focuses on the following overar
 4. To evaluate healthcare utilization and the economic impact Evaluate healthcare utilization and the economic impact of multiple acute and chronic conditions and identify “hotspotting” areas to better inform policies for lowering costs and patients’ financial burden in ALS, breast cancer and healthy vs. unhealthy (overweight and obesity) weight.
 
 Subsidy is available for 3 types of access:
-* GPC CDM data - research is not required to include ALS, breast cancer or weight (Ruffed GROUSE)
-* GPC CDM + CMS - research falls within the GROUSE goals and objectives of research in the areas of ALS, breast cancer or weight (Sage GROUSE)
-* CMS only - research falls within the GROUSE goals and objectives of research in the areas of ALS, breast cancer or weight(Sage GROUSE)
+* GPC CDM data - research is not required to include ALS, breast cancer or weight
+* GPC CDM + CMS - research falls within the GROUSE goals and objectives of research in the areas of ALS, breast cancer or weight
+* CMS only - research falls within the GROUSE goals and objectives of research in the areas of ALS, breast cancer or weight
 
-_Access to CMS data in Sage GROUSE that is not covered by the GROUSE protocol is not eligible for this subsidy._
+_Access to CMS data in GROUSE that is not covered by the GROUSE protocol is not eligible for this subsidy._
 
 ### GROUSE Subsidy Request Process
 ![GPC Subsidy Request Management v3 1](https://github.com/gpcnetwork/grouse-cms/assets/84152147/7811dd4f-a4ee-4e5a-9e0b-bcaae342989a)
@@ -33,7 +33,7 @@ Submitters who are not GPC qualified faculty members will be required to provide
 ### Step 2: Site PI Approval
 By approving the subsidy request, the site PI agrees to pay the following subsidy amount:
 
-**Ruffed GROUSE - GPC site CDM access only**
+**GROUSE - GPC site CDM access only**
 * Compute costs
   * $1000 set-up 1st year; 500 renewal each additional year
   * $500 for compute (initial credits with AWS and Snowflake; If extensive computation is conducted may require additional funds)
@@ -45,7 +45,7 @@ By approving the subsidy request, the site PI agrees to pay the following subsid
   * Subsequent years: $500 plus added compute costs if needed
 * _Non-subsidized flat rate is $15,000 plus infrastructure cost recovery percentage based on total grant award per year for the years GROUSE is used._
  
-**Sage GROUSE - CDM + CMS within protocol** 
+**GROUSE - CDM + CMS within protocol** 
 * Compute costs
   * $1000 set-up 1st year; 500 renewal each additional year
   * $500  for compute (initial credits with AWS and Snowflake; If extensive computation is conducted may require additional funds)
@@ -58,7 +58,7 @@ By approving the subsidy request, the site PI agrees to pay the following subsid
   * Subsequent years: $500 plus added compute costs if needed
 * _Non-subsidized flat rate is $40,000 plus infrastructure cost recovery percentage based on total grant award per year for the years GROUSE is used._
  
-**Sage GROUSE – CMS only**
+**GROUSE – CMS only**
 * Compute costs
   * $1000 set-up 1st year; 500 renewal each additional year
   * $500 for compute. (initial credits with AWS and Snowflake; If extensive computation is conducted may require additional funds)
