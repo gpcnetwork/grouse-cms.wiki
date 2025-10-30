@@ -3,7 +3,7 @@ GROUSE Subsidy is available upon approval to researchers wishing to access the G
 
 Learn more about [GROUSE](https://gpcnetwork.org/data/grouse/) and the [GROUSE cohorts](https://gpcnetwork.org/data/grouse/grouse-cohorts/).
 
-Access the [GROUSE Subsidy Request Form](https://showmeportal.missouri.edu/redcap/surveys/?s=AHHM73T8FN9RA4YJ).
+Access the [GROUSE Subsidy Request Form](https://redcap.missouri.edu/redcap/surveys/?s=AHHM73T8FN9RA4YJ).
 
 ### GROUSE Goals and Objectives
 Within the context of GPC and PCORnet, our study focuses on the following overarching goals:
@@ -13,27 +13,27 @@ Within the context of GPC and PCORnet, our study focuses on the following overar
 4. To evaluate healthcare utilization and the economic impact Evaluate healthcare utilization and the economic impact of multiple acute and chronic conditions and identify “hotspotting” areas to better inform policies for lowering costs and patients’ financial burden in ALS, breast cancer and healthy vs. unhealthy (overweight and obesity) weight.
 
 Subsidy is available for 3 types of access:
-* GPC CDM data (Ruffed GROUSE)
-* GPC CDM + CMS and research falls within the GROUSE goals and objectives (Sage GROUSE)
-* CMS only and research falls within the GROUSE goals and objectives(Sage GROUSE)
+* GPC CDM data - research is not required to include ALS, breast cancer or weight
+* GPC CDM + CMS - research falls within the GROUSE goals and objectives of research in the areas of ALS, breast cancer or weight
+* CMS only - research falls within the GROUSE goals and objectives of research in the areas of ALS, breast cancer or weight
 
-_Access to CMS data in Sage GROUSE that is not covered by the GROUSE protocol is not eligible for this subsidy._
+_Access to CMS data in GROUSE that is not covered by the GROUSE protocol is not eligible for this subsidy._
 
 ### GROUSE Subsidy Request Process
 ![GPC Subsidy Request Management v3 1](https://github.com/gpcnetwork/grouse-cms/assets/84152147/7811dd4f-a4ee-4e5a-9e0b-bcaae342989a)
 
-### Step 1: Complete the [GROUSE Subsidy Request Survey](https://showmeportal.missouri.edu/redcap/surveys/?s=JJMJWPWTAFCWJX7K)
+### Step 1: Complete the [GROUSE Subsidy Request Survey](https://redcap.missouri.edu/redcap/surveys/?s=AHHM73T8FN9RA4YJ)
 
 You are required to upload your aims page, provide a title, identify potential reasons for approval, and describe how this request aligns with the GPC grant. 
 
 Submitters who are not GPC qualified faculty members will be required to provide a name and contact information for the sponsoring faculty member.
 
-[Access the request form](https://showmeportal.missouri.edu/redcap/surveys/?s=JJMJWPWTAFCWJX7K)
+[Access the request form](https://redcap.missouri.edu/redcap/surveys/?s=AHHM73T8FN9RA4YJ)
 
 ### Step 2: Site PI Approval
 By approving the subsidy request, the site PI agrees to pay the following subsidy amount:
 
-**Ruffed GROUSE - GPC sites' CDM access only**
+**GROUSE - GPC site CDM access only**
 * Compute costs
   * $1000 set-up 1st year; 500 renewal each additional year
   * $500 for compute (initial credits with AWS and Snowflake; If extensive computation is conducted may require additional funds)
@@ -45,7 +45,7 @@ By approving the subsidy request, the site PI agrees to pay the following subsid
   * Subsequent years: $500 plus added compute costs if needed
 * _Non-subsidized flat rate is $15,000 plus infrastructure cost recovery percentage based on total grant award per year for the years GROUSE is used._
  
-**Sage GROUSE - CDM + CMS within protocol** 
+**GROUSE - CDM + CMS within protocol** 
 * Compute costs
   * $1000 set-up 1st year; 500 renewal each additional year
   * $500  for compute (initial credits with AWS and Snowflake; If extensive computation is conducted may require additional funds)
@@ -58,7 +58,7 @@ By approving the subsidy request, the site PI agrees to pay the following subsid
   * Subsequent years: $500 plus added compute costs if needed
 * _Non-subsidized flat rate is $40,000 plus infrastructure cost recovery percentage based on total grant award per year for the years GROUSE is used._
  
-**Sage GROUSE – CMS only**
+**GROUSE – CMS only**
 * Compute costs
   * $1000 set-up 1st year; 500 renewal each additional year
   * $500 for compute. (initial credits with AWS and Snowflake; If extensive computation is conducted may require additional funds)
@@ -71,6 +71,15 @@ By approving the subsidy request, the site PI agrees to pay the following subsid
 * _Non-subsidized flat rate is $25,000 plus infrastructure cost recovery percentage based on total grant award per year for the years GROUSE is used._
 
 For information on non-subsidized pricing, review the [GPC pricing guide](https://gpcnetwork.org/wp-content/uploads/Collaboration/Greater-Plains-Collaborative-Pricing-Latest-Version-04.29.22.pdf).
+
+**Site PI will review that the following subsidy eligibility requirements are met.**
+* Query can be fulfilled with no new CDM data elements
+* Intention is toward grant development, a student dissertation, or academic project
+* Requester has to be a junior investigator, e.g., no RO1 grant
+* Researchers that are requesting data as part of funded research, such as grants and contracts, will not be eligible for this support
+* Design has been vetted by the investigator/trainee's local GPC team
+* Query is developed and tested prior to distribution Specific aims and approach are supplied with the request
+* IRB approval or HSRD is supplied with the request Query SAS code is supplied with the request
  
 ### Step 3: GPC Honest Broker Review
 
@@ -91,4 +100,4 @@ The GPC PI will review and approve on behalf of GPC protocol alignment, strategi
 
 ### Step 7: Submit a DROC request
 
-Upon approval, submit a [DROC request](https://showmeportal.missouri.edu/redcap/surveys/?s=TMME39DF9DC773YM). In your request, upload a copy of your subsidy approval. 
+Upon approval, submit a [DROC request](https://redcap.missouri.edu/redcap/surveys/?s=TMME39DF9DC773YM). In your request, upload a copy of your subsidy approval. 
