@@ -23,11 +23,11 @@ Upon approval, the study team may be granted with data export priviledge which b
 
 ![7z-export-file](res/img/7z-export-file.png)
 
-3. **Submission to REDCap**. **From within your workspace**, use one of the web browsers (Firefox, Chrome or Edge) and nevigate to the designated Data-Export REDCap project created by Honest Broker:  
+3. **Submission to REDCap**. **From within your workspace**, use one of the web browsers (Firefox, Chrome or Edge) and nevigate to the designated Data-Exredport REDCap project created by Honest Broker:  
     - go to: https://redcap.missouri.edu/ 
     - REDCap uses InCommon federated authentication, you can login using your university credentials
     - Go to **My Projects** and go to the **Data-Export** project
-    - Upload the 7z-enrypted file to the **File Reposiroty**. 
+    - Upload the 7z-enrypted file to the **File Reposiroty** under **Applications** in the left banner. 
     - You may consider following certain naming convention for easy management if multiple exports are anticipated.
 
 **Remark: Access to the Data Export REDCap project is restricted to **at most 2 members** from the study team for security reasons.** 
