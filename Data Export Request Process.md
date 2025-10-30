@@ -9,7 +9,7 @@ Step 2: **Review**. GROUSE Honest Broker will review and approve/deny the reques
 
 Step 3: **Fulfillment**. Upon apoproval of the request, a designated Data Export REDCap project will be created where exported files will be stored in encrypted format. If you are eligible for "self-service data export", additional instructions will be communicated along with a pre-defined password for file encryption.
 
-*******
+***************************************************************************
 
 ### Self-Service Data Export Process
 
@@ -24,6 +24,7 @@ Upon approval, the study team may be granted with data export priviledge which b
 ![7z-export-file](res/img/7z-export-file.png)
 
 3. **Submission to REDCap**. **From within your workspace**, use one of the web browsers (Firefox, Chrome or Edge) and nevigate to the designated Data-Export REDCap project created by Honest Broker:  
+    - go to: https://redcap.missouri.edu/ 
     - REDCap uses InCommon federated authentication, you can login using your university credentials
     - Go to **My Projects** and go to the **Data-Export** project
     - Upload the 7z-enrypted file to the **File Reposiroty**. 
