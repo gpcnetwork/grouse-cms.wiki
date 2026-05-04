@@ -78,8 +78,10 @@ For information on non-subsidized pricing, review the [GPC pricing guide](https:
 * Requester has to be a junior investigator, e.g., no RO1 grant
 * Researchers that are requesting data as part of funded research, such as grants and contracts, will not be eligible for this support
 * Design has been vetted by the investigator/trainee's local GPC team
-* Query is developed and tested prior to distribution Specific aims and approach are supplied with the request
-* IRB approval or HSRD is supplied with the request Query SAS code is supplied with the request
+* Query is developed and tested prior to distribution 
+* Specific aims and approach are supplied with the request
+* IRB approval or HSRD is supplied with the request 
+* Query SAS code is supplied with the request
  
 ### Step 3: GPC Honest Broker Review
 
