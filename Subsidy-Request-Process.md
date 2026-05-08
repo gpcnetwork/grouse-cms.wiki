@@ -70,7 +70,7 @@ By approving the subsidy request, the site PI agrees to pay the following subsid
   * Subsequent years: $500 plus added compute costs if needed
 * _Non-subsidized flat rate is $25,000 plus infrastructure cost recovery percentage based on total grant award per year for the years GROUSE is used._
 
-For information on non-subsidized pricing, review the [GPC pricing guide](https://gpcnetwork.org/wp-content/uploads/Collaboration/Greater-Plains-Collaborative-Pricing-Latest-Version-04.29.22.pdf).
+For information on non-subsidized pricing, review the [GPC pricing guide](https://gpcnetwork.org/wp-content/uploads/ResearcherResources/Greater-Plains-Collaborative-Pricing-v4-draft-1.pdf).
 
 **Site PI will review that the following subsidy eligibility requirements are met.**
 * Query can be fulfilled with no new CDM data elements
