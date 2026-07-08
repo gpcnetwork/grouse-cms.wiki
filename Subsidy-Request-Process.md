@@ -1,5 +1,5 @@
 
-GROUSE Subsidy is available upon approval to researchers wishing to access the GROUSE environment meeting certain criteria. The research must contribute to the goals and objectives as defined in the [GROUSE protocol]doc/GROUSE_Keystone_Protocol_clean.pdf). You can access the latest protocol, full application and approval notice on the [GROUSE README page](https://github.com/gpcnetwork/grouse-cms).
+GROUSE Subsidy is available upon approval to researchers wishing to access the GROUSE environment meeting certain criteria. The research must contribute to the goals and objectives as defined in the [GROUSE protocol](https://github.com/gpcnetwork/grouse-cms/blob/main/doc/GROUSE_Keystone_Protocol_clean.pdf). You can access the latest protocol, full application and approval notice on the [GROUSE README page](https://github.com/gpcnetwork/grouse-cms).
 
 Learn more about [GROUSE](https://gpcnetwork.org/data/grouse/) and the [GROUSE cohorts](https://gpcnetwork.org/data/grouse/grouse-cohorts/).
 
